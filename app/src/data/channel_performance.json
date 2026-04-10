@@ -1,0 +1,1202 @@
+[
+  {
+    "month": "2024-01",
+    "channel": "organic",
+    "traffic": 384324,
+    "conversions": 12556,
+    "new_subscribers": 12556,
+    "spend": 0.0,
+    "cac": 0.0,
+    "gross_revenue": 275272.91
+  },
+  {
+    "month": "2024-01",
+    "channel": "paid_social",
+    "traffic": 258042,
+    "conversions": 7464,
+    "new_subscribers": 7464,
+    "spend": 589236.58,
+    "cac": 78.94,
+    "gross_revenue": 169273.16
+  },
+  {
+    "month": "2024-01",
+    "channel": "paid_search",
+    "traffic": 114953,
+    "conversions": 4775,
+    "new_subscribers": 4775,
+    "spend": 406725.0,
+    "cac": 85.18,
+    "gross_revenue": 102470.91
+  },
+  {
+    "month": "2024-01",
+    "channel": "affiliate",
+    "traffic": 71311,
+    "conversions": 1265,
+    "new_subscribers": 1265,
+    "spend": 130172.27,
+    "cac": 102.9,
+    "gross_revenue": 27547.65
+  },
+  {
+    "month": "2024-01",
+    "channel": "influencer",
+    "traffic": 81582,
+    "conversions": 2508,
+    "new_subscribers": 2508,
+    "spend": 208765.97,
+    "cac": 83.24,
+    "gross_revenue": 56463.03
+  },
+  {
+    "month": "2024-02",
+    "channel": "organic",
+    "traffic": 292078,
+    "conversions": 10660,
+    "new_subscribers": 10660,
+    "spend": 0.0,
+    "cac": 0.0,
+    "gross_revenue": 244425.85
+  },
+  {
+    "month": "2024-02",
+    "channel": "paid_social",
+    "traffic": 214376,
+    "conversions": 5713,
+    "new_subscribers": 5713,
+    "spend": 454450.67,
+    "cac": 79.55,
+    "gross_revenue": 133805.67
+  },
+  {
+    "month": "2024-02",
+    "channel": "paid_search",
+    "traffic": 93758,
+    "conversions": 3715,
+    "new_subscribers": 3715,
+    "spend": 344537.06,
+    "cac": 92.74,
+    "gross_revenue": 86231.07
+  },
+  {
+    "month": "2024-02",
+    "channel": "affiliate",
+    "traffic": 60908,
+    "conversions": 1194,
+    "new_subscribers": 1194,
+    "spend": 109444.06,
+    "cac": 91.66,
+    "gross_revenue": 26980.88
+  },
+  {
+    "month": "2024-02",
+    "channel": "influencer",
+    "traffic": 64717,
+    "conversions": 2086,
+    "new_subscribers": 2086,
+    "spend": 166955.58,
+    "cac": 80.04,
+    "gross_revenue": 48329.48
+  },
+  {
+    "month": "2024-03",
+    "channel": "organic",
+    "traffic": 311688,
+    "conversions": 11027,
+    "new_subscribers": 11027,
+    "spend": 0.0,
+    "cac": 0.0,
+    "gross_revenue": 252982.33
+  },
+  {
+    "month": "2024-03",
+    "channel": "paid_social",
+    "traffic": 194739,
+    "conversions": 5244,
+    "new_subscribers": 5244,
+    "spend": 422468.83,
+    "cac": 80.56,
+    "gross_revenue": 116171.39
+  },
+  {
+    "month": "2024-03",
+    "channel": "paid_search",
+    "traffic": 91642,
+    "conversions": 3633,
+    "new_subscribers": 3633,
+    "spend": 329916.53,
+    "cac": 90.81,
+    "gross_revenue": 80393.87
+  },
+  {
+    "month": "2024-03",
+    "channel": "affiliate",
+    "traffic": 54218,
+    "conversions": 1011,
+    "new_subscribers": 1011,
+    "spend": 97425.6,
+    "cac": 96.37,
+    "gross_revenue": 22213.08
+  },
+  {
+    "month": "2024-03",
+    "channel": "influencer",
+    "traffic": 67401,
+    "conversions": 2201,
+    "new_subscribers": 2201,
+    "spend": 152320.43,
+    "cac": 69.21,
+    "gross_revenue": 50099.09
+  },
+  {
+    "month": "2024-04",
+    "channel": "organic",
+    "traffic": 279925,
+    "conversions": 9335,
+    "new_subscribers": 9335,
+    "spend": 0.0,
+    "cac": 0.0,
+    "gross_revenue": 208391.44
+  },
+  {
+    "month": "2024-04",
+    "channel": "paid_social",
+    "traffic": 204881,
+    "conversions": 5849,
+    "new_subscribers": 5849,
+    "spend": 406366.11,
+    "cac": 69.48,
+    "gross_revenue": 132543.01
+  },
+  {
+    "month": "2024-04",
+    "channel": "paid_search",
+    "traffic": 91369,
+    "conversions": 3985,
+    "new_subscribers": 3985,
+    "spend": 280720.35,
+    "cac": 70.44,
+    "gross_revenue": 87819.55
+  },
+  {
+    "month": "2024-04",
+    "channel": "affiliate",
+    "traffic": 48658,
+    "conversions": 894,
+    "new_subscribers": 894,
+    "spend": 94247.26,
+    "cac": 105.42,
+    "gross_revenue": 19643.93
+  },
+  {
+    "month": "2024-04",
+    "channel": "influencer",
+    "traffic": 60432,
+    "conversions": 1883,
+    "new_subscribers": 1883,
+    "spend": 141012.75,
+    "cac": 74.89,
+    "gross_revenue": 43015.49
+  },
+  {
+    "month": "2024-05",
+    "channel": "organic",
+    "traffic": 273103,
+    "conversions": 9503,
+    "new_subscribers": 9503,
+    "spend": 0.0,
+    "cac": 0.0,
+    "gross_revenue": 210063.12
+  },
+  {
+    "month": "2024-05",
+    "channel": "paid_social",
+    "traffic": 172702,
+    "conversions": 4877,
+    "new_subscribers": 4877,
+    "spend": 381197.35,
+    "cac": 78.16,
+    "gross_revenue": 107773.4
+  },
+  {
+    "month": "2024-05",
+    "channel": "paid_search",
+    "traffic": 87282,
+    "conversions": 3614,
+    "new_subscribers": 3614,
+    "spend": 292881.3,
+    "cac": 81.04,
+    "gross_revenue": 79565.92
+  },
+  {
+    "month": "2024-05",
+    "channel": "affiliate",
+    "traffic": 47572,
+    "conversions": 852,
+    "new_subscribers": 852,
+    "spend": 82162.5,
+    "cac": 96.43,
+    "gross_revenue": 18481.08
+  },
+  {
+    "month": "2024-05",
+    "channel": "influencer",
+    "traffic": 55101,
+    "conversions": 1835,
+    "new_subscribers": 1835,
+    "spend": 129107.62,
+    "cac": 70.36,
+    "gross_revenue": 41102.36
+  },
+  {
+    "month": "2024-06",
+    "channel": "organic",
+    "traffic": 244155,
+    "conversions": 9138,
+    "new_subscribers": 9138,
+    "spend": 0.0,
+    "cac": 0.0,
+    "gross_revenue": 206585.54
+  },
+  {
+    "month": "2024-06",
+    "channel": "paid_social",
+    "traffic": 182813,
+    "conversions": 5377,
+    "new_subscribers": 5377,
+    "spend": 364879.77,
+    "cac": 67.86,
+    "gross_revenue": 116261.18
+  },
+  {
+    "month": "2024-06",
+    "channel": "paid_search",
+    "traffic": 79753,
+    "conversions": 3366,
+    "new_subscribers": 3366,
+    "spend": 267214.34,
+    "cac": 79.39,
+    "gross_revenue": 74409.83
+  },
+  {
+    "month": "2024-06",
+    "channel": "affiliate",
+    "traffic": 42072,
+    "conversions": 792,
+    "new_subscribers": 792,
+    "spend": 84414.56,
+    "cac": 106.58,
+    "gross_revenue": 17793.49
+  },
+  {
+    "month": "2024-06",
+    "channel": "influencer",
+    "traffic": 54066,
+    "conversions": 1672,
+    "new_subscribers": 1672,
+    "spend": 123402.81,
+    "cac": 73.81,
+    "gross_revenue": 37704.91
+  },
+  {
+    "month": "2024-07",
+    "channel": "organic",
+    "traffic": 252769,
+    "conversions": 9305,
+    "new_subscribers": 9305,
+    "spend": 0.0,
+    "cac": 0.0,
+    "gross_revenue": 206288.35
+  },
+  {
+    "month": "2024-07",
+    "channel": "paid_social",
+    "traffic": 167646,
+    "conversions": 4765,
+    "new_subscribers": 4765,
+    "spend": 353440.87,
+    "cac": 74.17,
+    "gross_revenue": 104302.66
+  },
+  {
+    "month": "2024-07",
+    "channel": "paid_search",
+    "traffic": 75235,
+    "conversions": 3283,
+    "new_subscribers": 3283,
+    "spend": 241504.54,
+    "cac": 73.56,
+    "gross_revenue": 74211.51
+  },
+  {
+    "month": "2024-07",
+    "channel": "affiliate",
+    "traffic": 42060,
+    "conversions": 745,
+    "new_subscribers": 745,
+    "spend": 80850.24,
+    "cac": 108.52,
+    "gross_revenue": 17405.44
+  },
+  {
+    "month": "2024-07",
+    "channel": "influencer",
+    "traffic": 51810,
+    "conversions": 1613,
+    "new_subscribers": 1613,
+    "spend": 127649.52,
+    "cac": 79.14,
+    "gross_revenue": 35023.82
+  },
+  {
+    "month": "2024-08",
+    "channel": "organic",
+    "traffic": 274507,
+    "conversions": 9050,
+    "new_subscribers": 9050,
+    "spend": 0.0,
+    "cac": 0.0,
+    "gross_revenue": 203865.32
+  },
+  {
+    "month": "2024-08",
+    "channel": "paid_social",
+    "traffic": 163869,
+    "conversions": 4755,
+    "new_subscribers": 4755,
+    "spend": 355865.35,
+    "cac": 74.84,
+    "gross_revenue": 109624.43
+  },
+  {
+    "month": "2024-08",
+    "channel": "paid_search",
+    "traffic": 79917,
+    "conversions": 3379,
+    "new_subscribers": 3379,
+    "spend": 282959.97,
+    "cac": 83.74,
+    "gross_revenue": 74677.68
+  },
+  {
+    "month": "2024-08",
+    "channel": "affiliate",
+    "traffic": 45873,
+    "conversions": 836,
+    "new_subscribers": 836,
+    "spend": 85522.22,
+    "cac": 102.3,
+    "gross_revenue": 18900.0
+  },
+  {
+    "month": "2024-08",
+    "channel": "influencer",
+    "traffic": 50275,
+    "conversions": 1566,
+    "new_subscribers": 1566,
+    "spend": 133978.39,
+    "cac": 85.55,
+    "gross_revenue": 36791.3
+  },
+  {
+    "month": "2024-09",
+    "channel": "organic",
+    "traffic": 311023,
+    "conversions": 10912,
+    "new_subscribers": 10912,
+    "spend": 0.0,
+    "cac": 0.0,
+    "gross_revenue": 238247.85
+  },
+  {
+    "month": "2024-09",
+    "channel": "paid_social",
+    "traffic": 200749,
+    "conversions": 5493,
+    "new_subscribers": 5493,
+    "spend": 429098.06,
+    "cac": 78.12,
+    "gross_revenue": 124786.2
+  },
+  {
+    "month": "2024-09",
+    "channel": "paid_search",
+    "traffic": 91449,
+    "conversions": 3610,
+    "new_subscribers": 3610,
+    "spend": 316677.06,
+    "cac": 87.72,
+    "gross_revenue": 82309.59
+  },
+  {
+    "month": "2024-09",
+    "channel": "affiliate",
+    "traffic": 59011,
+    "conversions": 1177,
+    "new_subscribers": 1177,
+    "spend": 97136.6,
+    "cac": 82.53,
+    "gross_revenue": 25557.73
+  },
+  {
+    "month": "2024-09",
+    "channel": "influencer",
+    "traffic": 64703,
+    "conversions": 1987,
+    "new_subscribers": 1987,
+    "spend": 164359.35,
+    "cac": 82.72,
+    "gross_revenue": 43414.85
+  },
+  {
+    "month": "2024-10",
+    "channel": "organic",
+    "traffic": 303381,
+    "conversions": 10577,
+    "new_subscribers": 10577,
+    "spend": 0.0,
+    "cac": 0.0,
+    "gross_revenue": 244259.22
+  },
+  {
+    "month": "2024-10",
+    "channel": "paid_social",
+    "traffic": 209839,
+    "conversions": 5620,
+    "new_subscribers": 5620,
+    "spend": 417104.15,
+    "cac": 74.22,
+    "gross_revenue": 122445.66
+  },
+  {
+    "month": "2024-10",
+    "channel": "paid_search",
+    "traffic": 90061,
+    "conversions": 3765,
+    "new_subscribers": 3765,
+    "spend": 315374.3,
+    "cac": 83.76,
+    "gross_revenue": 86534.63
+  },
+  {
+    "month": "2024-10",
+    "channel": "affiliate",
+    "traffic": 56866,
+    "conversions": 1019,
+    "new_subscribers": 1019,
+    "spend": 93473.37,
+    "cac": 91.73,
+    "gross_revenue": 22780.24
+  },
+  {
+    "month": "2024-10",
+    "channel": "influencer",
+    "traffic": 63472,
+    "conversions": 1959,
+    "new_subscribers": 1959,
+    "spend": 149229.2,
+    "cac": 76.18,
+    "gross_revenue": 42998.87
+  },
+  {
+    "month": "2024-11",
+    "channel": "organic",
+    "traffic": 285362,
+    "conversions": 9678,
+    "new_subscribers": 9678,
+    "spend": 0.0,
+    "cac": 0.0,
+    "gross_revenue": 211703.28
+  },
+  {
+    "month": "2024-11",
+    "channel": "paid_social",
+    "traffic": 202867,
+    "conversions": 5635,
+    "new_subscribers": 5635,
+    "spend": 401007.98,
+    "cac": 71.16,
+    "gross_revenue": 129762.04
+  },
+  {
+    "month": "2024-11",
+    "channel": "paid_search",
+    "traffic": 80389,
+    "conversions": 3612,
+    "new_subscribers": 3612,
+    "spend": 308311.94,
+    "cac": 85.36,
+    "gross_revenue": 83007.02
+  },
+  {
+    "month": "2024-11",
+    "channel": "affiliate",
+    "traffic": 53559,
+    "conversions": 1067,
+    "new_subscribers": 1067,
+    "spend": 90120.41,
+    "cac": 84.46,
+    "gross_revenue": 23147.9
+  },
+  {
+    "month": "2024-11",
+    "channel": "influencer",
+    "traffic": 54389,
+    "conversions": 1716,
+    "new_subscribers": 1716,
+    "spend": 140775.37,
+    "cac": 82.04,
+    "gross_revenue": 36916.71
+  },
+  {
+    "month": "2024-12",
+    "channel": "organic",
+    "traffic": 355794,
+    "conversions": 12043,
+    "new_subscribers": 12043,
+    "spend": 0.0,
+    "cac": 0.0,
+    "gross_revenue": 275580.34
+  },
+  {
+    "month": "2024-12",
+    "channel": "paid_social",
+    "traffic": 218416,
+    "conversions": 6049,
+    "new_subscribers": 6049,
+    "spend": 484888.53,
+    "cac": 80.16,
+    "gross_revenue": 140383.47
+  },
+  {
+    "month": "2024-12",
+    "channel": "paid_search",
+    "traffic": 101189,
+    "conversions": 4379,
+    "new_subscribers": 4379,
+    "spend": 334067.74,
+    "cac": 76.29,
+    "gross_revenue": 94990.56
+  },
+  {
+    "month": "2024-12",
+    "channel": "affiliate",
+    "traffic": 62409,
+    "conversions": 1198,
+    "new_subscribers": 1198,
+    "spend": 107091.34,
+    "cac": 89.39,
+    "gross_revenue": 26841.84
+  },
+  {
+    "month": "2024-12",
+    "channel": "influencer",
+    "traffic": 61323,
+    "conversions": 1985,
+    "new_subscribers": 1985,
+    "spend": 170819.88,
+    "cac": 86.06,
+    "gross_revenue": 44360.51
+  },
+  {
+    "month": "2025-01",
+    "channel": "organic",
+    "traffic": 398830,
+    "conversions": 14859,
+    "new_subscribers": 14859,
+    "spend": 0.0,
+    "cac": 0.0,
+    "gross_revenue": 320307.59
+  },
+  {
+    "month": "2025-01",
+    "channel": "paid_social",
+    "traffic": 256427,
+    "conversions": 7275,
+    "new_subscribers": 7275,
+    "spend": 551986.06,
+    "cac": 75.87,
+    "gross_revenue": 164967.75
+  },
+  {
+    "month": "2025-01",
+    "channel": "paid_search",
+    "traffic": 115602,
+    "conversions": 5120,
+    "new_subscribers": 5120,
+    "spend": 422455.63,
+    "cac": 82.51,
+    "gross_revenue": 111971.21
+  },
+  {
+    "month": "2025-01",
+    "channel": "affiliate",
+    "traffic": 72610,
+    "conversions": 1363,
+    "new_subscribers": 1363,
+    "spend": 128542.19,
+    "cac": 94.31,
+    "gross_revenue": 30654.87
+  },
+  {
+    "month": "2025-01",
+    "channel": "influencer",
+    "traffic": 86633,
+    "conversions": 2657,
+    "new_subscribers": 2657,
+    "spend": 197208.39,
+    "cac": 74.22,
+    "gross_revenue": 60439.88
+  },
+  {
+    "month": "2025-02",
+    "channel": "organic",
+    "traffic": 337343,
+    "conversions": 12090,
+    "new_subscribers": 12090,
+    "spend": 0.0,
+    "cac": 0.0,
+    "gross_revenue": 268056.78
+  },
+  {
+    "month": "2025-02",
+    "channel": "paid_social",
+    "traffic": 213529,
+    "conversions": 6189,
+    "new_subscribers": 6189,
+    "spend": 460072.79,
+    "cac": 74.34,
+    "gross_revenue": 134537.46
+  },
+  {
+    "month": "2025-02",
+    "channel": "paid_search",
+    "traffic": 108292,
+    "conversions": 4864,
+    "new_subscribers": 4864,
+    "spend": 331218.56,
+    "cac": 68.1,
+    "gross_revenue": 105730.41
+  },
+  {
+    "month": "2025-02",
+    "channel": "affiliate",
+    "traffic": 55874,
+    "conversions": 1125,
+    "new_subscribers": 1125,
+    "spend": 108463.37,
+    "cac": 96.41,
+    "gross_revenue": 26166.37
+  },
+  {
+    "month": "2025-02",
+    "channel": "influencer",
+    "traffic": 64622,
+    "conversions": 1968,
+    "new_subscribers": 1968,
+    "spend": 168358.41,
+    "cac": 85.55,
+    "gross_revenue": 45630.0
+  },
+  {
+    "month": "2025-03",
+    "channel": "organic",
+    "traffic": 333101,
+    "conversions": 12453,
+    "new_subscribers": 12453,
+    "spend": 0.0,
+    "cac": 0.0,
+    "gross_revenue": 284492.16
+  },
+  {
+    "month": "2025-03",
+    "channel": "paid_social",
+    "traffic": 193462,
+    "conversions": 5657,
+    "new_subscribers": 5657,
+    "spend": 448205.44,
+    "cac": 79.23,
+    "gross_revenue": 125429.37
+  },
+  {
+    "month": "2025-03",
+    "channel": "paid_search",
+    "traffic": 102458,
+    "conversions": 4082,
+    "new_subscribers": 4082,
+    "spend": 312709.02,
+    "cac": 76.61,
+    "gross_revenue": 89081.74
+  },
+  {
+    "month": "2025-03",
+    "channel": "affiliate",
+    "traffic": 55888,
+    "conversions": 1028,
+    "new_subscribers": 1028,
+    "spend": 101920.68,
+    "cac": 99.14,
+    "gross_revenue": 23382.64
+  },
+  {
+    "month": "2025-03",
+    "channel": "influencer",
+    "traffic": 60012,
+    "conversions": 1956,
+    "new_subscribers": 1956,
+    "spend": 157319.38,
+    "cac": 80.43,
+    "gross_revenue": 43210.16
+  },
+  {
+    "month": "2025-04",
+    "channel": "organic",
+    "traffic": 314351,
+    "conversions": 11535,
+    "new_subscribers": 11535,
+    "spend": 0.0,
+    "cac": 0.0,
+    "gross_revenue": 251196.23
+  },
+  {
+    "month": "2025-04",
+    "channel": "paid_social",
+    "traffic": 187676,
+    "conversions": 5090,
+    "new_subscribers": 5090,
+    "spend": 409817.66,
+    "cac": 80.51,
+    "gross_revenue": 109984.55
+  },
+  {
+    "month": "2025-04",
+    "channel": "paid_search",
+    "traffic": 88517,
+    "conversions": 3593,
+    "new_subscribers": 3593,
+    "spend": 296021.99,
+    "cac": 82.39,
+    "gross_revenue": 82661.58
+  },
+  {
+    "month": "2025-04",
+    "channel": "affiliate",
+    "traffic": 49558,
+    "conversions": 876,
+    "new_subscribers": 876,
+    "spend": 93707.54,
+    "cac": 106.97,
+    "gross_revenue": 19041.41
+  },
+  {
+    "month": "2025-04",
+    "channel": "influencer",
+    "traffic": 60683,
+    "conversions": 1954,
+    "new_subscribers": 1954,
+    "spend": 143675.76,
+    "cac": 73.53,
+    "gross_revenue": 45295.22
+  },
+  {
+    "month": "2025-05",
+    "channel": "organic",
+    "traffic": 274176,
+    "conversions": 9095,
+    "new_subscribers": 9095,
+    "spend": 0.0,
+    "cac": 0.0,
+    "gross_revenue": 201805.48
+  },
+  {
+    "month": "2025-05",
+    "channel": "paid_social",
+    "traffic": 191490,
+    "conversions": 5584,
+    "new_subscribers": 5584,
+    "spend": 393079.35,
+    "cac": 70.39,
+    "gross_revenue": 129767.65
+  },
+  {
+    "month": "2025-05",
+    "channel": "paid_search",
+    "traffic": 78252,
+    "conversions": 3171,
+    "new_subscribers": 3171,
+    "spend": 286815.24,
+    "cac": 90.45,
+    "gross_revenue": 69124.12
+  },
+  {
+    "month": "2025-05",
+    "channel": "affiliate",
+    "traffic": 50419,
+    "conversions": 945,
+    "new_subscribers": 945,
+    "spend": 82546.43,
+    "cac": 87.35,
+    "gross_revenue": 21504.27
+  },
+  {
+    "month": "2025-05",
+    "channel": "influencer",
+    "traffic": 57714,
+    "conversions": 1941,
+    "new_subscribers": 1941,
+    "spend": 139195.42,
+    "cac": 71.71,
+    "gross_revenue": 45534.55
+  },
+  {
+    "month": "2025-06",
+    "channel": "organic",
+    "traffic": 284998,
+    "conversions": 9311,
+    "new_subscribers": 9311,
+    "spend": 0.0,
+    "cac": 0.0,
+    "gross_revenue": 214170.9
+  },
+  {
+    "month": "2025-06",
+    "channel": "paid_social",
+    "traffic": 165435,
+    "conversions": 4911,
+    "new_subscribers": 4911,
+    "spend": 369997.09,
+    "cac": 75.34,
+    "gross_revenue": 113567.71
+  },
+  {
+    "month": "2025-06",
+    "channel": "paid_search",
+    "traffic": 81353,
+    "conversions": 3305,
+    "new_subscribers": 3305,
+    "spend": 253173.32,
+    "cac": 76.6,
+    "gross_revenue": 76318.02
+  },
+  {
+    "month": "2025-06",
+    "channel": "affiliate",
+    "traffic": 47532,
+    "conversions": 948,
+    "new_subscribers": 948,
+    "spend": 83306.44,
+    "cac": 87.88,
+    "gross_revenue": 20880.89
+  },
+  {
+    "month": "2025-06",
+    "channel": "influencer",
+    "traffic": 50676,
+    "conversions": 1577,
+    "new_subscribers": 1577,
+    "spend": 124026.84,
+    "cac": 78.65,
+    "gross_revenue": 36449.8
+  },
+  {
+    "month": "2025-07",
+    "channel": "organic",
+    "traffic": 249861,
+    "conversions": 8369,
+    "new_subscribers": 8369,
+    "spend": 0.0,
+    "cac": 0.0,
+    "gross_revenue": 186020.46
+  },
+  {
+    "month": "2025-07",
+    "channel": "paid_social",
+    "traffic": 173560,
+    "conversions": 5177,
+    "new_subscribers": 5177,
+    "spend": 349272.63,
+    "cac": 67.47,
+    "gross_revenue": 114571.47
+  },
+  {
+    "month": "2025-07",
+    "channel": "paid_search",
+    "traffic": 73564,
+    "conversions": 3297,
+    "new_subscribers": 3297,
+    "spend": 265365.41,
+    "cac": 80.49,
+    "gross_revenue": 74577.99
+  },
+  {
+    "month": "2025-07",
+    "channel": "affiliate",
+    "traffic": 40614,
+    "conversions": 822,
+    "new_subscribers": 822,
+    "spend": 81503.14,
+    "cac": 99.15,
+    "gross_revenue": 18026.34
+  },
+  {
+    "month": "2025-07",
+    "channel": "influencer",
+    "traffic": 47353,
+    "conversions": 1432,
+    "new_subscribers": 1432,
+    "spend": 125811.1,
+    "cac": 87.86,
+    "gross_revenue": 32101.62
+  },
+  {
+    "month": "2025-08",
+    "channel": "organic",
+    "traffic": 280265,
+    "conversions": 9955,
+    "new_subscribers": 9955,
+    "spend": 0.0,
+    "cac": 0.0,
+    "gross_revenue": 224721.0
+  },
+  {
+    "month": "2025-08",
+    "channel": "paid_social",
+    "traffic": 172767,
+    "conversions": 4889,
+    "new_subscribers": 4889,
+    "spend": 377316.7,
+    "cac": 77.18,
+    "gross_revenue": 107974.32
+  },
+  {
+    "month": "2025-08",
+    "channel": "paid_search",
+    "traffic": 73838,
+    "conversions": 3285,
+    "new_subscribers": 3285,
+    "spend": 278786.05,
+    "cac": 84.87,
+    "gross_revenue": 74313.67
+  },
+  {
+    "month": "2025-08",
+    "channel": "affiliate",
+    "traffic": 48242,
+    "conversions": 938,
+    "new_subscribers": 938,
+    "spend": 80004.98,
+    "cac": 85.29,
+    "gross_revenue": 20908.94
+  },
+  {
+    "month": "2025-08",
+    "channel": "influencer",
+    "traffic": 54187,
+    "conversions": 1692,
+    "new_subscribers": 1692,
+    "spend": 136593.8,
+    "cac": 80.73,
+    "gross_revenue": 37553.72
+  },
+  {
+    "month": "2025-09",
+    "channel": "organic",
+    "traffic": 353884,
+    "conversions": 12039,
+    "new_subscribers": 12039,
+    "spend": 0.0,
+    "cac": 0.0,
+    "gross_revenue": 267147.4
+  },
+  {
+    "month": "2025-09",
+    "channel": "paid_social",
+    "traffic": 206922,
+    "conversions": 5714,
+    "new_subscribers": 5714,
+    "spend": 424563.39,
+    "cac": 74.3,
+    "gross_revenue": 126645.24
+  },
+  {
+    "month": "2025-09",
+    "channel": "paid_search",
+    "traffic": 94516,
+    "conversions": 4214,
+    "new_subscribers": 4214,
+    "spend": 338611.32,
+    "cac": 80.35,
+    "gross_revenue": 96458.76
+  },
+  {
+    "month": "2025-09",
+    "channel": "affiliate",
+    "traffic": 56440,
+    "conversions": 1042,
+    "new_subscribers": 1042,
+    "spend": 94766.55,
+    "cac": 90.95,
+    "gross_revenue": 23590.62
+  },
+  {
+    "month": "2025-09",
+    "channel": "influencer",
+    "traffic": 60852,
+    "conversions": 1928,
+    "new_subscribers": 1928,
+    "spend": 159936.61,
+    "cac": 82.95,
+    "gross_revenue": 43776.85
+  },
+  {
+    "month": "2025-10",
+    "channel": "organic",
+    "traffic": 329610,
+    "conversions": 11442,
+    "new_subscribers": 11442,
+    "spend": 0.0,
+    "cac": 0.0,
+    "gross_revenue": 251818.42
+  },
+  {
+    "month": "2025-10",
+    "channel": "paid_social",
+    "traffic": 199141,
+    "conversions": 5889,
+    "new_subscribers": 5889,
+    "spend": 406127.04,
+    "cac": 68.96,
+    "gross_revenue": 136107.91
+  },
+  {
+    "month": "2025-10",
+    "channel": "paid_search",
+    "traffic": 85119,
+    "conversions": 3582,
+    "new_subscribers": 3582,
+    "spend": 304890.84,
+    "cac": 85.12,
+    "gross_revenue": 81671.72
+  },
+  {
+    "month": "2025-10",
+    "channel": "affiliate",
+    "traffic": 55466,
+    "conversions": 1090,
+    "new_subscribers": 1090,
+    "spend": 92384.09,
+    "cac": 84.76,
+    "gross_revenue": 24933.18
+  },
+  {
+    "month": "2025-10",
+    "channel": "influencer",
+    "traffic": 57111,
+    "conversions": 1705,
+    "new_subscribers": 1705,
+    "spend": 149627.05,
+    "cac": 87.76,
+    "gross_revenue": 37599.68
+  },
+  {
+    "month": "2025-11",
+    "channel": "organic",
+    "traffic": 330269,
+    "conversions": 10868,
+    "new_subscribers": 10868,
+    "spend": 0.0,
+    "cac": 0.0,
+    "gross_revenue": 241123.99
+  },
+  {
+    "month": "2025-11",
+    "channel": "paid_social",
+    "traffic": 193944,
+    "conversions": 5198,
+    "new_subscribers": 5198,
+    "spend": 398775.65,
+    "cac": 76.72,
+    "gross_revenue": 118086.39
+  },
+  {
+    "month": "2025-11",
+    "channel": "paid_search",
+    "traffic": 83069,
+    "conversions": 3565,
+    "new_subscribers": 3565,
+    "spend": 301890.9,
+    "cac": 84.68,
+    "gross_revenue": 76340.84
+  },
+  {
+    "month": "2025-11",
+    "channel": "affiliate",
+    "traffic": 52305,
+    "conversions": 939,
+    "new_subscribers": 939,
+    "spend": 87324.88,
+    "cac": 93.0,
+    "gross_revenue": 20846.45
+  },
+  {
+    "month": "2025-11",
+    "channel": "influencer",
+    "traffic": 61176,
+    "conversions": 1962,
+    "new_subscribers": 1962,
+    "spend": 138926.08,
+    "cac": 70.81,
+    "gross_revenue": 42175.58
+  },
+  {
+    "month": "2025-12",
+    "channel": "organic",
+    "traffic": 385413,
+    "conversions": 13407,
+    "new_subscribers": 13407,
+    "spend": 0.0,
+    "cac": 0.0,
+    "gross_revenue": 307212.37
+  },
+  {
+    "month": "2025-12",
+    "channel": "paid_social",
+    "traffic": 225898,
+    "conversions": 6757,
+    "new_subscribers": 6757,
+    "spend": 482791.83,
+    "cac": 71.45,
+    "gross_revenue": 152191.76
+  },
+  {
+    "month": "2025-12",
+    "channel": "paid_search",
+    "traffic": 106575,
+    "conversions": 4546,
+    "new_subscribers": 4546,
+    "spend": 341162.94,
+    "cac": 75.05,
+    "gross_revenue": 103459.05
+  },
+  {
+    "month": "2025-12",
+    "channel": "affiliate",
+    "traffic": 61126,
+    "conversions": 1169,
+    "new_subscribers": 1169,
+    "spend": 107046.2,
+    "cac": 91.57,
+    "gross_revenue": 26991.53
+  },
+  {
+    "month": "2025-12",
+    "channel": "influencer",
+    "traffic": 65732,
+    "conversions": 2032,
+    "new_subscribers": 2032,
+    "spend": 167271.41,
+    "cac": 82.32,
+    "gross_revenue": 44430.92
+  }
+]

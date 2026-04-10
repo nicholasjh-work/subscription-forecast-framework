@@ -1,0 +1,56 @@
+[
+  {
+    "driver": "Traffic / Leads",
+    "owner": "Marketing",
+    "metric": "Monthly Unique Visitors",
+    "cadence": "Weekly"
+  },
+  {
+    "driver": "Conversion Rate",
+    "owner": "Growth",
+    "metric": "Visitor-to-Subscriber %",
+    "cadence": "Weekly"
+  },
+  {
+    "driver": "CAC",
+    "owner": "Marketing / Finance",
+    "metric": "Cost per Acquisition by Channel",
+    "cadence": "Monthly"
+  },
+  {
+    "driver": "Plan Mix",
+    "owner": "Product / Pricing",
+    "metric": "Annual vs Monthly Split",
+    "cadence": "Monthly"
+  },
+  {
+    "driver": "Monthly Churn",
+    "owner": "Product / Member Experience",
+    "metric": "Monthly Churn Rate",
+    "cadence": "Monthly"
+  },
+  {
+    "driver": "Annual Renewal",
+    "owner": "Product / Member Experience",
+    "metric": "Annual Renewal Rate",
+    "cadence": "Quarterly"
+  },
+  {
+    "driver": "Reactivation",
+    "owner": "Growth / Lifecycle",
+    "metric": "Reactivation Rate",
+    "cadence": "Monthly"
+  },
+  {
+    "driver": "Promo Impact",
+    "owner": "Marketing / Finance",
+    "metric": "Discount Rate & Attach Rate",
+    "cadence": "Campaign"
+  },
+  {
+    "driver": "Forecast Governance",
+    "owner": "Finance / Analytics",
+    "metric": "MAPE, Bias, Variance %",
+    "cadence": "Monthly"
+  }
+]

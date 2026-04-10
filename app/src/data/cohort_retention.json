@@ -1,0 +1,6002 @@
+[
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2024-01",
+    "months_since_acquisition": 0,
+    "starting_members": 2056,
+    "active_members": 2056,
+    "retention_rate": 1.0,
+    "revenue": 51235.52,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2024-01",
+    "months_since_acquisition": 0,
+    "starting_members": 1371,
+    "active_members": 1318,
+    "retention_rate": 0.9613,
+    "revenue": 39540,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2024-02",
+    "months_since_acquisition": 1,
+    "starting_members": 2056,
+    "active_members": 1916,
+    "retention_rate": 0.9319,
+    "revenue": 47746.72,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2024-02",
+    "months_since_acquisition": 1,
+    "starting_members": 1371,
+    "active_members": 1224,
+    "retention_rate": 0.8928,
+    "revenue": 36720,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2024-03",
+    "months_since_acquisition": 2,
+    "starting_members": 2056,
+    "active_members": 1907,
+    "retention_rate": 0.9275,
+    "revenue": 47522.44,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2024-03",
+    "months_since_acquisition": 2,
+    "starting_members": 1371,
+    "active_members": 1104,
+    "retention_rate": 0.8053,
+    "revenue": 33120,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2024-04",
+    "months_since_acquisition": 3,
+    "starting_members": 2056,
+    "active_members": 1858,
+    "retention_rate": 0.9037,
+    "revenue": 46301.36,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2024-04",
+    "months_since_acquisition": 3,
+    "starting_members": 1371,
+    "active_members": 1017,
+    "retention_rate": 0.7418,
+    "revenue": 30510,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2024-05",
+    "months_since_acquisition": 4,
+    "starting_members": 2056,
+    "active_members": 1893,
+    "retention_rate": 0.9207,
+    "revenue": 47173.56,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2024-05",
+    "months_since_acquisition": 4,
+    "starting_members": 1371,
+    "active_members": 997,
+    "retention_rate": 0.7272,
+    "revenue": 29910,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2024-06",
+    "months_since_acquisition": 5,
+    "starting_members": 2056,
+    "active_members": 1872,
+    "retention_rate": 0.9105,
+    "revenue": 46650.24,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2024-06",
+    "months_since_acquisition": 5,
+    "starting_members": 1371,
+    "active_members": 953,
+    "retention_rate": 0.6951,
+    "revenue": 28590,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2024-07",
+    "months_since_acquisition": 6,
+    "starting_members": 2056,
+    "active_members": 1856,
+    "retention_rate": 0.9027,
+    "revenue": 46251.52,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2024-07",
+    "months_since_acquisition": 6,
+    "starting_members": 1371,
+    "active_members": 914,
+    "retention_rate": 0.6667,
+    "revenue": 27420,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2024-08",
+    "months_since_acquisition": 7,
+    "starting_members": 2056,
+    "active_members": 1750,
+    "retention_rate": 0.8512,
+    "revenue": 43610.0,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2024-08",
+    "months_since_acquisition": 7,
+    "starting_members": 1371,
+    "active_members": 886,
+    "retention_rate": 0.6462,
+    "revenue": 26580,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2024-09",
+    "months_since_acquisition": 8,
+    "starting_members": 2056,
+    "active_members": 1835,
+    "retention_rate": 0.8925,
+    "revenue": 45728.2,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2024-09",
+    "months_since_acquisition": 8,
+    "starting_members": 1371,
+    "active_members": 831,
+    "retention_rate": 0.6061,
+    "revenue": 24930,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2024-10",
+    "months_since_acquisition": 9,
+    "starting_members": 2056,
+    "active_members": 1794,
+    "retention_rate": 0.8726,
+    "revenue": 44706.48,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2024-10",
+    "months_since_acquisition": 9,
+    "starting_members": 1371,
+    "active_members": 853,
+    "retention_rate": 0.6222,
+    "revenue": 25590,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2024-11",
+    "months_since_acquisition": 10,
+    "starting_members": 2056,
+    "active_members": 1741,
+    "retention_rate": 0.8468,
+    "revenue": 43385.72,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2024-11",
+    "months_since_acquisition": 10,
+    "starting_members": 1371,
+    "active_members": 816,
+    "retention_rate": 0.5952,
+    "revenue": 24480,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2024-12",
+    "months_since_acquisition": 11,
+    "starting_members": 2056,
+    "active_members": 1774,
+    "retention_rate": 0.8628,
+    "revenue": 44208.08,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2024-12",
+    "months_since_acquisition": 11,
+    "starting_members": 1371,
+    "active_members": 779,
+    "retention_rate": 0.5682,
+    "revenue": 23370,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2025-01",
+    "months_since_acquisition": 12,
+    "starting_members": 2056,
+    "active_members": 1715,
+    "retention_rate": 0.8341,
+    "revenue": 42737.8,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2025-01",
+    "months_since_acquisition": 12,
+    "starting_members": 1371,
+    "active_members": 799,
+    "retention_rate": 0.5828,
+    "revenue": 23970,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 13,
+    "starting_members": 2056,
+    "active_members": 1740,
+    "retention_rate": 0.8463,
+    "revenue": 43360.8,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 13,
+    "starting_members": 1371,
+    "active_members": 804,
+    "retention_rate": 0.5864,
+    "revenue": 24120,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 14,
+    "starting_members": 2056,
+    "active_members": 1767,
+    "retention_rate": 0.8594,
+    "revenue": 44033.64,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 14,
+    "starting_members": 1371,
+    "active_members": 780,
+    "retention_rate": 0.5689,
+    "revenue": 23400,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 15,
+    "starting_members": 2056,
+    "active_members": 1667,
+    "retention_rate": 0.8108,
+    "revenue": 41541.64,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 15,
+    "starting_members": 1371,
+    "active_members": 810,
+    "retention_rate": 0.5908,
+    "revenue": 24300,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 16,
+    "starting_members": 2056,
+    "active_members": 1665,
+    "retention_rate": 0.8098,
+    "revenue": 41491.8,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 16,
+    "starting_members": 1371,
+    "active_members": 792,
+    "retention_rate": 0.5777,
+    "revenue": 23760,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 17,
+    "starting_members": 2056,
+    "active_members": 1734,
+    "retention_rate": 0.8434,
+    "revenue": 43211.28,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 17,
+    "starting_members": 1371,
+    "active_members": 807,
+    "retention_rate": 0.5886,
+    "revenue": 24210,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 18,
+    "starting_members": 2056,
+    "active_members": 1697,
+    "retention_rate": 0.8254,
+    "revenue": 42289.24,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 18,
+    "starting_members": 1371,
+    "active_members": 832,
+    "retention_rate": 0.6069,
+    "revenue": 24960,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 19,
+    "starting_members": 2056,
+    "active_members": 1722,
+    "retention_rate": 0.8375,
+    "revenue": 42912.24,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 19,
+    "starting_members": 1371,
+    "active_members": 802,
+    "retention_rate": 0.585,
+    "revenue": 24060,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 20,
+    "starting_members": 2056,
+    "active_members": 1731,
+    "retention_rate": 0.8419,
+    "revenue": 43136.52,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 20,
+    "starting_members": 1371,
+    "active_members": 782,
+    "retention_rate": 0.5704,
+    "revenue": 23460,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 21,
+    "starting_members": 2056,
+    "active_members": 1742,
+    "retention_rate": 0.8473,
+    "revenue": 43410.64,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 21,
+    "starting_members": 1371,
+    "active_members": 824,
+    "retention_rate": 0.601,
+    "revenue": 24720,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 22,
+    "starting_members": 2056,
+    "active_members": 1736,
+    "retention_rate": 0.8444,
+    "revenue": 43261.12,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 22,
+    "starting_members": 1371,
+    "active_members": 820,
+    "retention_rate": 0.5981,
+    "revenue": 24600,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 23,
+    "starting_members": 2056,
+    "active_members": 1745,
+    "retention_rate": 0.8487,
+    "revenue": 43485.4,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-01",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 23,
+    "starting_members": 1371,
+    "active_members": 788,
+    "retention_rate": 0.5748,
+    "revenue": 23640,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2024-02",
+    "months_since_acquisition": 0,
+    "starting_members": 1682,
+    "active_members": 1667,
+    "retention_rate": 0.9911,
+    "revenue": 41541.64,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2024-02",
+    "months_since_acquisition": 0,
+    "starting_members": 1121,
+    "active_members": 1094,
+    "retention_rate": 0.9759,
+    "revenue": 32820,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2024-03",
+    "months_since_acquisition": 1,
+    "starting_members": 1682,
+    "active_members": 1604,
+    "retention_rate": 0.9536,
+    "revenue": 39971.68,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2024-03",
+    "months_since_acquisition": 1,
+    "starting_members": 1121,
+    "active_members": 978,
+    "retention_rate": 0.8724,
+    "revenue": 29340,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2024-04",
+    "months_since_acquisition": 2,
+    "starting_members": 1682,
+    "active_members": 1580,
+    "retention_rate": 0.9394,
+    "revenue": 39373.6,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2024-04",
+    "months_since_acquisition": 2,
+    "starting_members": 1121,
+    "active_members": 888,
+    "retention_rate": 0.7921,
+    "revenue": 26640,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2024-05",
+    "months_since_acquisition": 3,
+    "starting_members": 1682,
+    "active_members": 1548,
+    "retention_rate": 0.9203,
+    "revenue": 38576.16,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2024-05",
+    "months_since_acquisition": 3,
+    "starting_members": 1121,
+    "active_members": 868,
+    "retention_rate": 0.7743,
+    "revenue": 26040,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2024-06",
+    "months_since_acquisition": 4,
+    "starting_members": 1682,
+    "active_members": 1509,
+    "retention_rate": 0.8971,
+    "revenue": 37604.28,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2024-06",
+    "months_since_acquisition": 4,
+    "starting_members": 1121,
+    "active_members": 794,
+    "retention_rate": 0.7083,
+    "revenue": 23820,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2024-07",
+    "months_since_acquisition": 5,
+    "starting_members": 1682,
+    "active_members": 1551,
+    "retention_rate": 0.9221,
+    "revenue": 38650.92,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2024-07",
+    "months_since_acquisition": 5,
+    "starting_members": 1121,
+    "active_members": 756,
+    "retention_rate": 0.6744,
+    "revenue": 22680,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2024-08",
+    "months_since_acquisition": 6,
+    "starting_members": 1682,
+    "active_members": 1524,
+    "retention_rate": 0.9061,
+    "revenue": 37978.08,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2024-08",
+    "months_since_acquisition": 6,
+    "starting_members": 1121,
+    "active_members": 725,
+    "retention_rate": 0.6467,
+    "revenue": 21750,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2024-09",
+    "months_since_acquisition": 7,
+    "starting_members": 1682,
+    "active_members": 1430,
+    "retention_rate": 0.8502,
+    "revenue": 35635.6,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2024-09",
+    "months_since_acquisition": 7,
+    "starting_members": 1121,
+    "active_members": 737,
+    "retention_rate": 0.6574,
+    "revenue": 22110,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2024-10",
+    "months_since_acquisition": 8,
+    "starting_members": 1682,
+    "active_members": 1487,
+    "retention_rate": 0.8841,
+    "revenue": 37056.04,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2024-10",
+    "months_since_acquisition": 8,
+    "starting_members": 1121,
+    "active_members": 705,
+    "retention_rate": 0.6289,
+    "revenue": 21150,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2024-11",
+    "months_since_acquisition": 9,
+    "starting_members": 1682,
+    "active_members": 1448,
+    "retention_rate": 0.8609,
+    "revenue": 36084.16,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2024-11",
+    "months_since_acquisition": 9,
+    "starting_members": 1121,
+    "active_members": 683,
+    "retention_rate": 0.6093,
+    "revenue": 20490,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2024-12",
+    "months_since_acquisition": 10,
+    "starting_members": 1682,
+    "active_members": 1405,
+    "retention_rate": 0.8353,
+    "revenue": 35012.6,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2024-12",
+    "months_since_acquisition": 10,
+    "starting_members": 1121,
+    "active_members": 651,
+    "retention_rate": 0.5807,
+    "revenue": 19530,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2025-01",
+    "months_since_acquisition": 11,
+    "starting_members": 1682,
+    "active_members": 1391,
+    "retention_rate": 0.827,
+    "revenue": 34663.72,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2025-01",
+    "months_since_acquisition": 11,
+    "starting_members": 1121,
+    "active_members": 665,
+    "retention_rate": 0.5932,
+    "revenue": 19950,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 12,
+    "starting_members": 1682,
+    "active_members": 1430,
+    "retention_rate": 0.8502,
+    "revenue": 35635.6,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 12,
+    "starting_members": 1121,
+    "active_members": 675,
+    "retention_rate": 0.6021,
+    "revenue": 20250,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 13,
+    "starting_members": 1682,
+    "active_members": 1427,
+    "retention_rate": 0.8484,
+    "revenue": 35560.84,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 13,
+    "starting_members": 1121,
+    "active_members": 679,
+    "retention_rate": 0.6057,
+    "revenue": 20370,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 14,
+    "starting_members": 1682,
+    "active_members": 1415,
+    "retention_rate": 0.8413,
+    "revenue": 35261.8,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 14,
+    "starting_members": 1121,
+    "active_members": 651,
+    "retention_rate": 0.5807,
+    "revenue": 19530,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 15,
+    "starting_members": 1682,
+    "active_members": 1413,
+    "retention_rate": 0.8401,
+    "revenue": 35211.96,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 15,
+    "starting_members": 1121,
+    "active_members": 644,
+    "retention_rate": 0.5745,
+    "revenue": 19320,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 16,
+    "starting_members": 1682,
+    "active_members": 1421,
+    "retention_rate": 0.8448,
+    "revenue": 35411.32,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 16,
+    "starting_members": 1121,
+    "active_members": 645,
+    "retention_rate": 0.5754,
+    "revenue": 19350,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 17,
+    "starting_members": 1682,
+    "active_members": 1367,
+    "retention_rate": 0.8127,
+    "revenue": 34065.64,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 17,
+    "starting_members": 1121,
+    "active_members": 674,
+    "retention_rate": 0.6012,
+    "revenue": 20220,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 18,
+    "starting_members": 1682,
+    "active_members": 1392,
+    "retention_rate": 0.8276,
+    "revenue": 34688.64,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 18,
+    "starting_members": 1121,
+    "active_members": 670,
+    "retention_rate": 0.5977,
+    "revenue": 20100,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 19,
+    "starting_members": 1682,
+    "active_members": 1413,
+    "retention_rate": 0.8401,
+    "revenue": 35211.96,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 19,
+    "starting_members": 1121,
+    "active_members": 672,
+    "retention_rate": 0.5995,
+    "revenue": 20160,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 20,
+    "starting_members": 1682,
+    "active_members": 1439,
+    "retention_rate": 0.8555,
+    "revenue": 35859.88,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 20,
+    "starting_members": 1121,
+    "active_members": 680,
+    "retention_rate": 0.6066,
+    "revenue": 20400,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 21,
+    "starting_members": 1682,
+    "active_members": 1437,
+    "retention_rate": 0.8543,
+    "revenue": 35810.04,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 21,
+    "starting_members": 1121,
+    "active_members": 663,
+    "retention_rate": 0.5914,
+    "revenue": 19890,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 22,
+    "starting_members": 1682,
+    "active_members": 1419,
+    "retention_rate": 0.8436,
+    "revenue": 35361.48,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-02",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 22,
+    "starting_members": 1121,
+    "active_members": 636,
+    "retention_rate": 0.5674,
+    "revenue": 19080,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2024-03",
+    "months_since_acquisition": 0,
+    "starting_members": 1663,
+    "active_members": 1663,
+    "retention_rate": 1.0,
+    "revenue": 41441.96,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2024-03",
+    "months_since_acquisition": 0,
+    "starting_members": 1109,
+    "active_members": 1109,
+    "retention_rate": 1.0,
+    "revenue": 33270,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2024-04",
+    "months_since_acquisition": 1,
+    "starting_members": 1663,
+    "active_members": 1578,
+    "retention_rate": 0.9489,
+    "revenue": 39323.76,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2024-04",
+    "months_since_acquisition": 1,
+    "starting_members": 1109,
+    "active_members": 949,
+    "retention_rate": 0.8557,
+    "revenue": 28470,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2024-05",
+    "months_since_acquisition": 2,
+    "starting_members": 1663,
+    "active_members": 1594,
+    "retention_rate": 0.9585,
+    "revenue": 39722.48,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2024-05",
+    "months_since_acquisition": 2,
+    "starting_members": 1109,
+    "active_members": 892,
+    "retention_rate": 0.8043,
+    "revenue": 26760,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2024-06",
+    "months_since_acquisition": 3,
+    "starting_members": 1663,
+    "active_members": 1521,
+    "retention_rate": 0.9146,
+    "revenue": 37903.32,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2024-06",
+    "months_since_acquisition": 3,
+    "starting_members": 1109,
+    "active_members": 820,
+    "retention_rate": 0.7394,
+    "revenue": 24600,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2024-07",
+    "months_since_acquisition": 4,
+    "starting_members": 1663,
+    "active_members": 1544,
+    "retention_rate": 0.9284,
+    "revenue": 38476.48,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2024-07",
+    "months_since_acquisition": 4,
+    "starting_members": 1109,
+    "active_members": 809,
+    "retention_rate": 0.7295,
+    "revenue": 24270,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2024-08",
+    "months_since_acquisition": 5,
+    "starting_members": 1663,
+    "active_members": 1478,
+    "retention_rate": 0.8888,
+    "revenue": 36831.76,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2024-08",
+    "months_since_acquisition": 5,
+    "starting_members": 1109,
+    "active_members": 752,
+    "retention_rate": 0.6781,
+    "revenue": 22560,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2024-09",
+    "months_since_acquisition": 6,
+    "starting_members": 1663,
+    "active_members": 1486,
+    "retention_rate": 0.8936,
+    "revenue": 37031.12,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2024-09",
+    "months_since_acquisition": 6,
+    "starting_members": 1109,
+    "active_members": 714,
+    "retention_rate": 0.6438,
+    "revenue": 21420,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2024-10",
+    "months_since_acquisition": 7,
+    "starting_members": 1663,
+    "active_members": 1481,
+    "retention_rate": 0.8906,
+    "revenue": 36906.52,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2024-10",
+    "months_since_acquisition": 7,
+    "starting_members": 1109,
+    "active_members": 702,
+    "retention_rate": 0.633,
+    "revenue": 21060,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2024-11",
+    "months_since_acquisition": 8,
+    "starting_members": 1663,
+    "active_members": 1431,
+    "retention_rate": 0.8605,
+    "revenue": 35660.52,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2024-11",
+    "months_since_acquisition": 8,
+    "starting_members": 1109,
+    "active_members": 687,
+    "retention_rate": 0.6195,
+    "revenue": 20610,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2024-12",
+    "months_since_acquisition": 9,
+    "starting_members": 1663,
+    "active_members": 1410,
+    "retention_rate": 0.8479,
+    "revenue": 35137.2,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2024-12",
+    "months_since_acquisition": 9,
+    "starting_members": 1109,
+    "active_members": 683,
+    "retention_rate": 0.6159,
+    "revenue": 20490,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2025-01",
+    "months_since_acquisition": 10,
+    "starting_members": 1663,
+    "active_members": 1433,
+    "retention_rate": 0.8617,
+    "revenue": 35710.36,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2025-01",
+    "months_since_acquisition": 10,
+    "starting_members": 1109,
+    "active_members": 665,
+    "retention_rate": 0.5996,
+    "revenue": 19950,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 11,
+    "starting_members": 1663,
+    "active_members": 1349,
+    "retention_rate": 0.8112,
+    "revenue": 33617.08,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 11,
+    "starting_members": 1109,
+    "active_members": 630,
+    "retention_rate": 0.5681,
+    "revenue": 18900,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 12,
+    "starting_members": 1663,
+    "active_members": 1356,
+    "retention_rate": 0.8154,
+    "revenue": 33791.52,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 12,
+    "starting_members": 1109,
+    "active_members": 656,
+    "retention_rate": 0.5915,
+    "revenue": 19680,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 13,
+    "starting_members": 1663,
+    "active_members": 1406,
+    "retention_rate": 0.8455,
+    "revenue": 35037.52,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 13,
+    "starting_members": 1109,
+    "active_members": 640,
+    "retention_rate": 0.5771,
+    "revenue": 19200,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 14,
+    "starting_members": 1663,
+    "active_members": 1405,
+    "retention_rate": 0.8449,
+    "revenue": 35012.6,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 14,
+    "starting_members": 1109,
+    "active_members": 650,
+    "retention_rate": 0.5861,
+    "revenue": 19500,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 15,
+    "starting_members": 1663,
+    "active_members": 1384,
+    "retention_rate": 0.8322,
+    "revenue": 34489.28,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 15,
+    "starting_members": 1109,
+    "active_members": 640,
+    "retention_rate": 0.5771,
+    "revenue": 19200,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 16,
+    "starting_members": 1663,
+    "active_members": 1414,
+    "retention_rate": 0.8503,
+    "revenue": 35236.88,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 16,
+    "starting_members": 1109,
+    "active_members": 633,
+    "retention_rate": 0.5708,
+    "revenue": 18990,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 17,
+    "starting_members": 1663,
+    "active_members": 1383,
+    "retention_rate": 0.8316,
+    "revenue": 34464.36,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 17,
+    "starting_members": 1109,
+    "active_members": 641,
+    "retention_rate": 0.578,
+    "revenue": 19230,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 18,
+    "starting_members": 1663,
+    "active_members": 1407,
+    "retention_rate": 0.8461,
+    "revenue": 35062.44,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 18,
+    "starting_members": 1109,
+    "active_members": 650,
+    "retention_rate": 0.5861,
+    "revenue": 19500,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 19,
+    "starting_members": 1663,
+    "active_members": 1406,
+    "retention_rate": 0.8455,
+    "revenue": 35037.52,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 19,
+    "starting_members": 1109,
+    "active_members": 630,
+    "retention_rate": 0.5681,
+    "revenue": 18900,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 20,
+    "starting_members": 1663,
+    "active_members": 1379,
+    "retention_rate": 0.8292,
+    "revenue": 34364.68,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 20,
+    "starting_members": 1109,
+    "active_members": 655,
+    "retention_rate": 0.5906,
+    "revenue": 19650,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 21,
+    "starting_members": 1663,
+    "active_members": 1341,
+    "retention_rate": 0.8064,
+    "revenue": 33417.72,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-03",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 21,
+    "starting_members": 1109,
+    "active_members": 641,
+    "retention_rate": 0.578,
+    "revenue": 19230,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2024-04",
+    "months_since_acquisition": 0,
+    "starting_members": 1579,
+    "active_members": 1539,
+    "retention_rate": 0.9747,
+    "revenue": 38351.88,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2024-04",
+    "months_since_acquisition": 0,
+    "starting_members": 1053,
+    "active_members": 1020,
+    "retention_rate": 0.9687,
+    "revenue": 30600,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2024-05",
+    "months_since_acquisition": 1,
+    "starting_members": 1579,
+    "active_members": 1497,
+    "retention_rate": 0.9481,
+    "revenue": 37305.24,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2024-05",
+    "months_since_acquisition": 1,
+    "starting_members": 1053,
+    "active_members": 910,
+    "retention_rate": 0.8642,
+    "revenue": 27300,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2024-06",
+    "months_since_acquisition": 2,
+    "starting_members": 1579,
+    "active_members": 1440,
+    "retention_rate": 0.912,
+    "revenue": 35884.8,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2024-06",
+    "months_since_acquisition": 2,
+    "starting_members": 1053,
+    "active_members": 874,
+    "retention_rate": 0.83,
+    "revenue": 26220,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2024-07",
+    "months_since_acquisition": 3,
+    "starting_members": 1579,
+    "active_members": 1427,
+    "retention_rate": 0.9037,
+    "revenue": 35560.84,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2024-07",
+    "months_since_acquisition": 3,
+    "starting_members": 1053,
+    "active_members": 799,
+    "retention_rate": 0.7588,
+    "revenue": 23970,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2024-08",
+    "months_since_acquisition": 4,
+    "starting_members": 1579,
+    "active_members": 1450,
+    "retention_rate": 0.9183,
+    "revenue": 36134.0,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2024-08",
+    "months_since_acquisition": 4,
+    "starting_members": 1053,
+    "active_members": 764,
+    "retention_rate": 0.7255,
+    "revenue": 22920,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2024-09",
+    "months_since_acquisition": 5,
+    "starting_members": 1579,
+    "active_members": 1447,
+    "retention_rate": 0.9164,
+    "revenue": 36059.24,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2024-09",
+    "months_since_acquisition": 5,
+    "starting_members": 1053,
+    "active_members": 749,
+    "retention_rate": 0.7113,
+    "revenue": 22470,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2024-10",
+    "months_since_acquisition": 6,
+    "starting_members": 1579,
+    "active_members": 1356,
+    "retention_rate": 0.8588,
+    "revenue": 33791.52,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2024-10",
+    "months_since_acquisition": 6,
+    "starting_members": 1053,
+    "active_members": 719,
+    "retention_rate": 0.6828,
+    "revenue": 21570,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2024-11",
+    "months_since_acquisition": 7,
+    "starting_members": 1579,
+    "active_members": 1338,
+    "retention_rate": 0.8474,
+    "revenue": 33342.96,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2024-11",
+    "months_since_acquisition": 7,
+    "starting_members": 1053,
+    "active_members": 657,
+    "retention_rate": 0.6239,
+    "revenue": 19710,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2024-12",
+    "months_since_acquisition": 8,
+    "starting_members": 1579,
+    "active_members": 1407,
+    "retention_rate": 0.8911,
+    "revenue": 35062.44,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2024-12",
+    "months_since_acquisition": 8,
+    "starting_members": 1053,
+    "active_members": 676,
+    "retention_rate": 0.642,
+    "revenue": 20280,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2025-01",
+    "months_since_acquisition": 9,
+    "starting_members": 1579,
+    "active_members": 1358,
+    "retention_rate": 0.86,
+    "revenue": 33841.36,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2025-01",
+    "months_since_acquisition": 9,
+    "starting_members": 1053,
+    "active_members": 642,
+    "retention_rate": 0.6097,
+    "revenue": 19260,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 10,
+    "starting_members": 1579,
+    "active_members": 1355,
+    "retention_rate": 0.8581,
+    "revenue": 33766.6,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 10,
+    "starting_members": 1053,
+    "active_members": 625,
+    "retention_rate": 0.5935,
+    "revenue": 18750,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 11,
+    "starting_members": 1579,
+    "active_members": 1283,
+    "retention_rate": 0.8125,
+    "revenue": 31972.36,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 11,
+    "starting_members": 1053,
+    "active_members": 597,
+    "retention_rate": 0.567,
+    "revenue": 17910,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 12,
+    "starting_members": 1579,
+    "active_members": 1303,
+    "retention_rate": 0.8252,
+    "revenue": 32470.76,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 12,
+    "starting_members": 1053,
+    "active_members": 631,
+    "retention_rate": 0.5992,
+    "revenue": 18930,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 13,
+    "starting_members": 1579,
+    "active_members": 1330,
+    "retention_rate": 0.8423,
+    "revenue": 33143.6,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 13,
+    "starting_members": 1053,
+    "active_members": 632,
+    "retention_rate": 0.6002,
+    "revenue": 18960,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 14,
+    "starting_members": 1579,
+    "active_members": 1358,
+    "retention_rate": 0.86,
+    "revenue": 33841.36,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 14,
+    "starting_members": 1053,
+    "active_members": 600,
+    "retention_rate": 0.5698,
+    "revenue": 18000,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 15,
+    "starting_members": 1579,
+    "active_members": 1351,
+    "retention_rate": 0.8556,
+    "revenue": 33666.92,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 15,
+    "starting_members": 1053,
+    "active_members": 607,
+    "retention_rate": 0.5764,
+    "revenue": 18210,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 16,
+    "starting_members": 1579,
+    "active_members": 1327,
+    "retention_rate": 0.8404,
+    "revenue": 33068.84,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 16,
+    "starting_members": 1053,
+    "active_members": 619,
+    "retention_rate": 0.5878,
+    "revenue": 18570,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 17,
+    "starting_members": 1579,
+    "active_members": 1310,
+    "retention_rate": 0.8296,
+    "revenue": 32645.2,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 17,
+    "starting_members": 1053,
+    "active_members": 609,
+    "retention_rate": 0.5783,
+    "revenue": 18270,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 18,
+    "starting_members": 1579,
+    "active_members": 1304,
+    "retention_rate": 0.8258,
+    "revenue": 32495.68,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 18,
+    "starting_members": 1053,
+    "active_members": 610,
+    "retention_rate": 0.5793,
+    "revenue": 18300,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 19,
+    "starting_members": 1579,
+    "active_members": 1288,
+    "retention_rate": 0.8157,
+    "revenue": 32096.96,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 19,
+    "starting_members": 1053,
+    "active_members": 618,
+    "retention_rate": 0.5869,
+    "revenue": 18540,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 20,
+    "starting_members": 1579,
+    "active_members": 1283,
+    "retention_rate": 0.8125,
+    "revenue": 31972.36,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-04",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 20,
+    "starting_members": 1053,
+    "active_members": 618,
+    "retention_rate": 0.5869,
+    "revenue": 18540,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2024-05",
+    "months_since_acquisition": 0,
+    "starting_members": 1488,
+    "active_members": 1488,
+    "retention_rate": 1.0,
+    "revenue": 37080.96,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2024-05",
+    "months_since_acquisition": 0,
+    "starting_members": 992,
+    "active_members": 976,
+    "retention_rate": 0.9839,
+    "revenue": 29280,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2024-06",
+    "months_since_acquisition": 1,
+    "starting_members": 1488,
+    "active_members": 1459,
+    "retention_rate": 0.9805,
+    "revenue": 36358.28,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2024-06",
+    "months_since_acquisition": 1,
+    "starting_members": 992,
+    "active_members": 888,
+    "retention_rate": 0.8952,
+    "revenue": 26640,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2024-07",
+    "months_since_acquisition": 2,
+    "starting_members": 1488,
+    "active_members": 1437,
+    "retention_rate": 0.9657,
+    "revenue": 35810.04,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2024-07",
+    "months_since_acquisition": 2,
+    "starting_members": 992,
+    "active_members": 794,
+    "retention_rate": 0.8004,
+    "revenue": 23820,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2024-08",
+    "months_since_acquisition": 3,
+    "starting_members": 1488,
+    "active_members": 1342,
+    "retention_rate": 0.9019,
+    "revenue": 33442.64,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2024-08",
+    "months_since_acquisition": 3,
+    "starting_members": 992,
+    "active_members": 743,
+    "retention_rate": 0.749,
+    "revenue": 22290,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2024-09",
+    "months_since_acquisition": 4,
+    "starting_members": 1488,
+    "active_members": 1357,
+    "retention_rate": 0.912,
+    "revenue": 33816.44,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2024-09",
+    "months_since_acquisition": 4,
+    "starting_members": 992,
+    "active_members": 733,
+    "retention_rate": 0.7389,
+    "revenue": 21990,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2024-10",
+    "months_since_acquisition": 5,
+    "starting_members": 1488,
+    "active_members": 1347,
+    "retention_rate": 0.9052,
+    "revenue": 33567.24,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2024-10",
+    "months_since_acquisition": 5,
+    "starting_members": 992,
+    "active_members": 675,
+    "retention_rate": 0.6804,
+    "revenue": 20250,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2024-11",
+    "months_since_acquisition": 6,
+    "starting_members": 1488,
+    "active_members": 1342,
+    "retention_rate": 0.9019,
+    "revenue": 33442.64,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2024-11",
+    "months_since_acquisition": 6,
+    "starting_members": 992,
+    "active_members": 661,
+    "retention_rate": 0.6663,
+    "revenue": 19830,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2024-12",
+    "months_since_acquisition": 7,
+    "starting_members": 1488,
+    "active_members": 1326,
+    "retention_rate": 0.8911,
+    "revenue": 33043.92,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2024-12",
+    "months_since_acquisition": 7,
+    "starting_members": 992,
+    "active_members": 653,
+    "retention_rate": 0.6583,
+    "revenue": 19590,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2025-01",
+    "months_since_acquisition": 8,
+    "starting_members": 1488,
+    "active_members": 1283,
+    "retention_rate": 0.8622,
+    "revenue": 31972.36,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2025-01",
+    "months_since_acquisition": 8,
+    "starting_members": 992,
+    "active_members": 640,
+    "retention_rate": 0.6452,
+    "revenue": 19200,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 9,
+    "starting_members": 1488,
+    "active_members": 1279,
+    "retention_rate": 0.8595,
+    "revenue": 31872.68,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 9,
+    "starting_members": 992,
+    "active_members": 607,
+    "retention_rate": 0.6119,
+    "revenue": 18210,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 10,
+    "starting_members": 1488,
+    "active_members": 1269,
+    "retention_rate": 0.8528,
+    "revenue": 31623.48,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 10,
+    "starting_members": 992,
+    "active_members": 607,
+    "retention_rate": 0.6119,
+    "revenue": 18210,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 11,
+    "starting_members": 1488,
+    "active_members": 1254,
+    "retention_rate": 0.8427,
+    "revenue": 31249.68,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 11,
+    "starting_members": 992,
+    "active_members": 568,
+    "retention_rate": 0.5726,
+    "revenue": 17040,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 12,
+    "starting_members": 1488,
+    "active_members": 1205,
+    "retention_rate": 0.8098,
+    "revenue": 30028.6,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 12,
+    "starting_members": 992,
+    "active_members": 579,
+    "retention_rate": 0.5837,
+    "revenue": 17370,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 13,
+    "starting_members": 1488,
+    "active_members": 1226,
+    "retention_rate": 0.8239,
+    "revenue": 30551.92,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 13,
+    "starting_members": 992,
+    "active_members": 573,
+    "retention_rate": 0.5776,
+    "revenue": 17190,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 14,
+    "starting_members": 1488,
+    "active_members": 1204,
+    "retention_rate": 0.8091,
+    "revenue": 30003.68,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 14,
+    "starting_members": 992,
+    "active_members": 582,
+    "retention_rate": 0.5867,
+    "revenue": 17460,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 15,
+    "starting_members": 1488,
+    "active_members": 1227,
+    "retention_rate": 0.8246,
+    "revenue": 30576.84,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 15,
+    "starting_members": 992,
+    "active_members": 580,
+    "retention_rate": 0.5847,
+    "revenue": 17400,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 16,
+    "starting_members": 1488,
+    "active_members": 1204,
+    "retention_rate": 0.8091,
+    "revenue": 30003.68,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 16,
+    "starting_members": 992,
+    "active_members": 595,
+    "retention_rate": 0.5998,
+    "revenue": 17850,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 17,
+    "starting_members": 1488,
+    "active_members": 1206,
+    "retention_rate": 0.8105,
+    "revenue": 30053.52,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 17,
+    "starting_members": 992,
+    "active_members": 597,
+    "retention_rate": 0.6018,
+    "revenue": 17910,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 18,
+    "starting_members": 1488,
+    "active_members": 1274,
+    "retention_rate": 0.8562,
+    "revenue": 31748.08,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 18,
+    "starting_members": 992,
+    "active_members": 587,
+    "retention_rate": 0.5917,
+    "revenue": 17610,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 19,
+    "starting_members": 1488,
+    "active_members": 1244,
+    "retention_rate": 0.836,
+    "revenue": 31000.48,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-05",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 19,
+    "starting_members": 992,
+    "active_members": 580,
+    "retention_rate": 0.5847,
+    "revenue": 17400,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2024-06",
+    "months_since_acquisition": 0,
+    "starting_members": 1464,
+    "active_members": 1462,
+    "retention_rate": 0.9986,
+    "revenue": 36433.04,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2024-06",
+    "months_since_acquisition": 0,
+    "starting_members": 976,
+    "active_members": 976,
+    "retention_rate": 1.0,
+    "revenue": 29280,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2024-07",
+    "months_since_acquisition": 1,
+    "starting_members": 1464,
+    "active_members": 1452,
+    "retention_rate": 0.9918,
+    "revenue": 36183.84,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2024-07",
+    "months_since_acquisition": 1,
+    "starting_members": 976,
+    "active_members": 851,
+    "retention_rate": 0.8719,
+    "revenue": 25530,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2024-08",
+    "months_since_acquisition": 2,
+    "starting_members": 1464,
+    "active_members": 1414,
+    "retention_rate": 0.9658,
+    "revenue": 35236.88,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2024-08",
+    "months_since_acquisition": 2,
+    "starting_members": 976,
+    "active_members": 804,
+    "retention_rate": 0.8238,
+    "revenue": 24120,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2024-09",
+    "months_since_acquisition": 3,
+    "starting_members": 1464,
+    "active_members": 1337,
+    "retention_rate": 0.9133,
+    "revenue": 33318.04,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2024-09",
+    "months_since_acquisition": 3,
+    "starting_members": 976,
+    "active_members": 746,
+    "retention_rate": 0.7643,
+    "revenue": 22380,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2024-10",
+    "months_since_acquisition": 4,
+    "starting_members": 1464,
+    "active_members": 1293,
+    "retention_rate": 0.8832,
+    "revenue": 32221.56,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2024-10",
+    "months_since_acquisition": 4,
+    "starting_members": 976,
+    "active_members": 687,
+    "retention_rate": 0.7039,
+    "revenue": 20610,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2024-11",
+    "months_since_acquisition": 5,
+    "starting_members": 1464,
+    "active_members": 1274,
+    "retention_rate": 0.8702,
+    "revenue": 31748.08,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2024-11",
+    "months_since_acquisition": 5,
+    "starting_members": 976,
+    "active_members": 698,
+    "retention_rate": 0.7152,
+    "revenue": 20940,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2024-12",
+    "months_since_acquisition": 6,
+    "starting_members": 1464,
+    "active_members": 1282,
+    "retention_rate": 0.8757,
+    "revenue": 31947.44,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2024-12",
+    "months_since_acquisition": 6,
+    "starting_members": 976,
+    "active_members": 660,
+    "retention_rate": 0.6762,
+    "revenue": 19800,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2025-01",
+    "months_since_acquisition": 7,
+    "starting_members": 1464,
+    "active_members": 1282,
+    "retention_rate": 0.8757,
+    "revenue": 31947.44,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2025-01",
+    "months_since_acquisition": 7,
+    "starting_members": 976,
+    "active_members": 616,
+    "retention_rate": 0.6311,
+    "revenue": 18480,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 8,
+    "starting_members": 1464,
+    "active_members": 1244,
+    "retention_rate": 0.8497,
+    "revenue": 31000.48,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 8,
+    "starting_members": 976,
+    "active_members": 609,
+    "retention_rate": 0.624,
+    "revenue": 18270,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 9,
+    "starting_members": 1464,
+    "active_members": 1247,
+    "retention_rate": 0.8518,
+    "revenue": 31075.24,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 9,
+    "starting_members": 976,
+    "active_members": 593,
+    "retention_rate": 0.6076,
+    "revenue": 17790,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 10,
+    "starting_members": 1464,
+    "active_members": 1208,
+    "retention_rate": 0.8251,
+    "revenue": 30103.36,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 10,
+    "starting_members": 976,
+    "active_members": 577,
+    "retention_rate": 0.5912,
+    "revenue": 17310,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 11,
+    "starting_members": 1464,
+    "active_members": 1204,
+    "retention_rate": 0.8224,
+    "revenue": 30003.68,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 11,
+    "starting_members": 976,
+    "active_members": 569,
+    "retention_rate": 0.583,
+    "revenue": 17070,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 12,
+    "starting_members": 1464,
+    "active_members": 1209,
+    "retention_rate": 0.8258,
+    "revenue": 30128.28,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 12,
+    "starting_members": 976,
+    "active_members": 576,
+    "retention_rate": 0.5902,
+    "revenue": 17280,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 13,
+    "starting_members": 1464,
+    "active_members": 1248,
+    "retention_rate": 0.8525,
+    "revenue": 31100.16,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 13,
+    "starting_members": 976,
+    "active_members": 578,
+    "retention_rate": 0.5922,
+    "revenue": 17340,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 14,
+    "starting_members": 1464,
+    "active_members": 1186,
+    "retention_rate": 0.8101,
+    "revenue": 29555.12,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 14,
+    "starting_members": 976,
+    "active_members": 556,
+    "retention_rate": 0.5697,
+    "revenue": 16680,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 15,
+    "starting_members": 1464,
+    "active_members": 1238,
+    "retention_rate": 0.8456,
+    "revenue": 30850.96,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 15,
+    "starting_members": 976,
+    "active_members": 564,
+    "retention_rate": 0.5779,
+    "revenue": 16920,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 16,
+    "starting_members": 1464,
+    "active_members": 1242,
+    "retention_rate": 0.8484,
+    "revenue": 30950.64,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 16,
+    "starting_members": 976,
+    "active_members": 579,
+    "retention_rate": 0.5932,
+    "revenue": 17370,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 17,
+    "starting_members": 1464,
+    "active_members": 1258,
+    "retention_rate": 0.8593,
+    "revenue": 31349.36,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 17,
+    "starting_members": 976,
+    "active_members": 588,
+    "retention_rate": 0.6025,
+    "revenue": 17640,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 18,
+    "starting_members": 1464,
+    "active_members": 1209,
+    "retention_rate": 0.8258,
+    "revenue": 30128.28,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-06",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 18,
+    "starting_members": 976,
+    "active_members": 576,
+    "retention_rate": 0.5902,
+    "revenue": 17280,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2024-07",
+    "months_since_acquisition": 0,
+    "starting_members": 1419,
+    "active_members": 1376,
+    "retention_rate": 0.9697,
+    "revenue": 34289.92,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2024-07",
+    "months_since_acquisition": 0,
+    "starting_members": 946,
+    "active_members": 931,
+    "retention_rate": 0.9841,
+    "revenue": 27930,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2024-08",
+    "months_since_acquisition": 1,
+    "starting_members": 1419,
+    "active_members": 1414,
+    "retention_rate": 0.9965,
+    "revenue": 35236.88,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2024-08",
+    "months_since_acquisition": 1,
+    "starting_members": 946,
+    "active_members": 839,
+    "retention_rate": 0.8869,
+    "revenue": 25170,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2024-09",
+    "months_since_acquisition": 2,
+    "starting_members": 1419,
+    "active_members": 1331,
+    "retention_rate": 0.938,
+    "revenue": 33168.52,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2024-09",
+    "months_since_acquisition": 2,
+    "starting_members": 946,
+    "active_members": 777,
+    "retention_rate": 0.8214,
+    "revenue": 23310,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2024-10",
+    "months_since_acquisition": 3,
+    "starting_members": 1419,
+    "active_members": 1353,
+    "retention_rate": 0.9535,
+    "revenue": 33716.76,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2024-10",
+    "months_since_acquisition": 3,
+    "starting_members": 946,
+    "active_members": 715,
+    "retention_rate": 0.7558,
+    "revenue": 21450,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2024-11",
+    "months_since_acquisition": 4,
+    "starting_members": 1419,
+    "active_members": 1273,
+    "retention_rate": 0.8971,
+    "revenue": 31723.16,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2024-11",
+    "months_since_acquisition": 4,
+    "starting_members": 946,
+    "active_members": 701,
+    "retention_rate": 0.741,
+    "revenue": 21030,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2024-12",
+    "months_since_acquisition": 5,
+    "starting_members": 1419,
+    "active_members": 1298,
+    "retention_rate": 0.9147,
+    "revenue": 32346.16,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2024-12",
+    "months_since_acquisition": 5,
+    "starting_members": 946,
+    "active_members": 666,
+    "retention_rate": 0.704,
+    "revenue": 19980,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2025-01",
+    "months_since_acquisition": 6,
+    "starting_members": 1419,
+    "active_members": 1285,
+    "retention_rate": 0.9056,
+    "revenue": 32022.2,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2025-01",
+    "months_since_acquisition": 6,
+    "starting_members": 946,
+    "active_members": 641,
+    "retention_rate": 0.6776,
+    "revenue": 19230,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 7,
+    "starting_members": 1419,
+    "active_members": 1258,
+    "retention_rate": 0.8865,
+    "revenue": 31349.36,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 7,
+    "starting_members": 946,
+    "active_members": 612,
+    "retention_rate": 0.6469,
+    "revenue": 18360,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 8,
+    "starting_members": 1419,
+    "active_members": 1240,
+    "retention_rate": 0.8739,
+    "revenue": 30900.8,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 8,
+    "starting_members": 946,
+    "active_members": 589,
+    "retention_rate": 0.6226,
+    "revenue": 17670,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 9,
+    "starting_members": 1419,
+    "active_members": 1202,
+    "retention_rate": 0.8471,
+    "revenue": 29953.84,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 9,
+    "starting_members": 946,
+    "active_members": 568,
+    "retention_rate": 0.6004,
+    "revenue": 17040,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 10,
+    "starting_members": 1419,
+    "active_members": 1173,
+    "retention_rate": 0.8266,
+    "revenue": 29231.16,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 10,
+    "starting_members": 946,
+    "active_members": 553,
+    "retention_rate": 0.5846,
+    "revenue": 16590,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 11,
+    "starting_members": 1419,
+    "active_members": 1223,
+    "retention_rate": 0.8619,
+    "revenue": 30477.16,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 11,
+    "starting_members": 946,
+    "active_members": 554,
+    "retention_rate": 0.5856,
+    "revenue": 16620,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 12,
+    "starting_members": 1419,
+    "active_members": 1163,
+    "retention_rate": 0.8196,
+    "revenue": 28981.96,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 12,
+    "starting_members": 946,
+    "active_members": 541,
+    "retention_rate": 0.5719,
+    "revenue": 16230,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 13,
+    "starting_members": 1419,
+    "active_members": 1150,
+    "retention_rate": 0.8104,
+    "revenue": 28658.0,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 13,
+    "starting_members": 946,
+    "active_members": 568,
+    "retention_rate": 0.6004,
+    "revenue": 17040,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 14,
+    "starting_members": 1419,
+    "active_members": 1152,
+    "retention_rate": 0.8118,
+    "revenue": 28707.84,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 14,
+    "starting_members": 946,
+    "active_members": 565,
+    "retention_rate": 0.5973,
+    "revenue": 16950,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 15,
+    "starting_members": 1419,
+    "active_members": 1213,
+    "retention_rate": 0.8548,
+    "revenue": 30227.96,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 15,
+    "starting_members": 946,
+    "active_members": 570,
+    "retention_rate": 0.6025,
+    "revenue": 17100,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 16,
+    "starting_members": 1419,
+    "active_members": 1147,
+    "retention_rate": 0.8083,
+    "revenue": 28583.24,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 16,
+    "starting_members": 946,
+    "active_members": 548,
+    "retention_rate": 0.5793,
+    "revenue": 16440,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 17,
+    "starting_members": 1419,
+    "active_members": 1208,
+    "retention_rate": 0.8513,
+    "revenue": 30103.36,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-07",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 17,
+    "starting_members": 946,
+    "active_members": 540,
+    "retention_rate": 0.5708,
+    "revenue": 16200,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2024-08",
+    "months_since_acquisition": 0,
+    "starting_members": 1410,
+    "active_members": 1390,
+    "retention_rate": 0.9858,
+    "revenue": 34638.8,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2024-08",
+    "months_since_acquisition": 0,
+    "starting_members": 940,
+    "active_members": 913,
+    "retention_rate": 0.9713,
+    "revenue": 27390,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2024-09",
+    "months_since_acquisition": 1,
+    "starting_members": 1410,
+    "active_members": 1392,
+    "retention_rate": 0.9872,
+    "revenue": 34688.64,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2024-09",
+    "months_since_acquisition": 1,
+    "starting_members": 940,
+    "active_members": 838,
+    "retention_rate": 0.8915,
+    "revenue": 25140,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2024-10",
+    "months_since_acquisition": 2,
+    "starting_members": 1410,
+    "active_members": 1361,
+    "retention_rate": 0.9652,
+    "revenue": 33916.12,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2024-10",
+    "months_since_acquisition": 2,
+    "starting_members": 940,
+    "active_members": 748,
+    "retention_rate": 0.7957,
+    "revenue": 22440,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2024-11",
+    "months_since_acquisition": 3,
+    "starting_members": 1410,
+    "active_members": 1299,
+    "retention_rate": 0.9213,
+    "revenue": 32371.08,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2024-11",
+    "months_since_acquisition": 3,
+    "starting_members": 940,
+    "active_members": 715,
+    "retention_rate": 0.7606,
+    "revenue": 21450,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2024-12",
+    "months_since_acquisition": 4,
+    "starting_members": 1410,
+    "active_members": 1292,
+    "retention_rate": 0.9163,
+    "revenue": 32196.64,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2024-12",
+    "months_since_acquisition": 4,
+    "starting_members": 940,
+    "active_members": 670,
+    "retention_rate": 0.7128,
+    "revenue": 20100,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2025-01",
+    "months_since_acquisition": 5,
+    "starting_members": 1410,
+    "active_members": 1257,
+    "retention_rate": 0.8915,
+    "revenue": 31324.44,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2025-01",
+    "months_since_acquisition": 5,
+    "starting_members": 940,
+    "active_members": 644,
+    "retention_rate": 0.6851,
+    "revenue": 19320,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 6,
+    "starting_members": 1410,
+    "active_members": 1270,
+    "retention_rate": 0.9007,
+    "revenue": 31648.4,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 6,
+    "starting_members": 940,
+    "active_members": 624,
+    "retention_rate": 0.6638,
+    "revenue": 18720,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 7,
+    "starting_members": 1410,
+    "active_members": 1237,
+    "retention_rate": 0.8773,
+    "revenue": 30826.04,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 7,
+    "starting_members": 940,
+    "active_members": 599,
+    "retention_rate": 0.6372,
+    "revenue": 17970,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 8,
+    "starting_members": 1410,
+    "active_members": 1247,
+    "retention_rate": 0.8844,
+    "revenue": 31075.24,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 8,
+    "starting_members": 940,
+    "active_members": 587,
+    "retention_rate": 0.6245,
+    "revenue": 17610,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 9,
+    "starting_members": 1410,
+    "active_members": 1234,
+    "retention_rate": 0.8752,
+    "revenue": 30751.28,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 9,
+    "starting_members": 940,
+    "active_members": 565,
+    "retention_rate": 0.6011,
+    "revenue": 16950,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 10,
+    "starting_members": 1410,
+    "active_members": 1230,
+    "retention_rate": 0.8723,
+    "revenue": 30651.6,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 10,
+    "starting_members": 940,
+    "active_members": 580,
+    "retention_rate": 0.617,
+    "revenue": 17400,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 11,
+    "starting_members": 1410,
+    "active_members": 1175,
+    "retention_rate": 0.8333,
+    "revenue": 29281.0,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 11,
+    "starting_members": 940,
+    "active_members": 543,
+    "retention_rate": 0.5777,
+    "revenue": 16290,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 12,
+    "starting_members": 1410,
+    "active_members": 1168,
+    "retention_rate": 0.8284,
+    "revenue": 29106.56,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 12,
+    "starting_members": 940,
+    "active_members": 552,
+    "retention_rate": 0.5872,
+    "revenue": 16560,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 13,
+    "starting_members": 1410,
+    "active_members": 1217,
+    "retention_rate": 0.8631,
+    "revenue": 30327.64,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 13,
+    "starting_members": 940,
+    "active_members": 564,
+    "retention_rate": 0.6,
+    "revenue": 16920,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 14,
+    "starting_members": 1410,
+    "active_members": 1203,
+    "retention_rate": 0.8532,
+    "revenue": 29978.76,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 14,
+    "starting_members": 940,
+    "active_members": 537,
+    "retention_rate": 0.5713,
+    "revenue": 16110,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 15,
+    "starting_members": 1410,
+    "active_members": 1157,
+    "retention_rate": 0.8206,
+    "revenue": 28832.44,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 15,
+    "starting_members": 940,
+    "active_members": 557,
+    "retention_rate": 0.5926,
+    "revenue": 16710,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 16,
+    "starting_members": 1410,
+    "active_members": 1209,
+    "retention_rate": 0.8574,
+    "revenue": 30128.28,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-08",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 16,
+    "starting_members": 940,
+    "active_members": 553,
+    "retention_rate": 0.5883,
+    "revenue": 16590,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2024-09",
+    "months_since_acquisition": 0,
+    "starting_members": 1668,
+    "active_members": 1613,
+    "retention_rate": 0.967,
+    "revenue": 40195.96,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2024-09",
+    "months_since_acquisition": 0,
+    "starting_members": 1112,
+    "active_members": 1112,
+    "retention_rate": 1.0,
+    "revenue": 33360,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2024-10",
+    "months_since_acquisition": 1,
+    "starting_members": 1668,
+    "active_members": 1649,
+    "retention_rate": 0.9886,
+    "revenue": 41093.08,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2024-10",
+    "months_since_acquisition": 1,
+    "starting_members": 1112,
+    "active_members": 958,
+    "retention_rate": 0.8615,
+    "revenue": 28740,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2024-11",
+    "months_since_acquisition": 2,
+    "starting_members": 1668,
+    "active_members": 1605,
+    "retention_rate": 0.9622,
+    "revenue": 39996.6,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2024-11",
+    "months_since_acquisition": 2,
+    "starting_members": 1112,
+    "active_members": 892,
+    "retention_rate": 0.8022,
+    "revenue": 26760,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2024-12",
+    "months_since_acquisition": 3,
+    "starting_members": 1668,
+    "active_members": 1587,
+    "retention_rate": 0.9514,
+    "revenue": 39548.04,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2024-12",
+    "months_since_acquisition": 3,
+    "starting_members": 1112,
+    "active_members": 830,
+    "retention_rate": 0.7464,
+    "revenue": 24900,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2025-01",
+    "months_since_acquisition": 4,
+    "starting_members": 1668,
+    "active_members": 1503,
+    "retention_rate": 0.9011,
+    "revenue": 37454.76,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2025-01",
+    "months_since_acquisition": 4,
+    "starting_members": 1112,
+    "active_members": 833,
+    "retention_rate": 0.7491,
+    "revenue": 24990,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 5,
+    "starting_members": 1668,
+    "active_members": 1464,
+    "retention_rate": 0.8777,
+    "revenue": 36482.88,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 5,
+    "starting_members": 1112,
+    "active_members": 771,
+    "retention_rate": 0.6933,
+    "revenue": 23130,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 6,
+    "starting_members": 1668,
+    "active_members": 1461,
+    "retention_rate": 0.8759,
+    "revenue": 36408.12,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 6,
+    "starting_members": 1112,
+    "active_members": 716,
+    "retention_rate": 0.6439,
+    "revenue": 21480,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 7,
+    "starting_members": 1668,
+    "active_members": 1414,
+    "retention_rate": 0.8477,
+    "revenue": 35236.88,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 7,
+    "starting_members": 1112,
+    "active_members": 719,
+    "retention_rate": 0.6466,
+    "revenue": 21570,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 8,
+    "starting_members": 1668,
+    "active_members": 1417,
+    "retention_rate": 0.8495,
+    "revenue": 35311.64,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 8,
+    "starting_members": 1112,
+    "active_members": 721,
+    "retention_rate": 0.6484,
+    "revenue": 21630,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 9,
+    "starting_members": 1668,
+    "active_members": 1414,
+    "retention_rate": 0.8477,
+    "revenue": 35236.88,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 9,
+    "starting_members": 1112,
+    "active_members": 652,
+    "retention_rate": 0.5863,
+    "revenue": 19560,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 10,
+    "starting_members": 1668,
+    "active_members": 1453,
+    "retention_rate": 0.8711,
+    "revenue": 36208.76,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 10,
+    "starting_members": 1112,
+    "active_members": 679,
+    "retention_rate": 0.6106,
+    "revenue": 20370,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 11,
+    "starting_members": 1668,
+    "active_members": 1408,
+    "retention_rate": 0.8441,
+    "revenue": 35087.36,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 11,
+    "starting_members": 1112,
+    "active_members": 666,
+    "retention_rate": 0.5989,
+    "revenue": 19980,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 12,
+    "starting_members": 1668,
+    "active_members": 1358,
+    "retention_rate": 0.8141,
+    "revenue": 33841.36,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 12,
+    "starting_members": 1112,
+    "active_members": 643,
+    "retention_rate": 0.5782,
+    "revenue": 19290,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 13,
+    "starting_members": 1668,
+    "active_members": 1426,
+    "retention_rate": 0.8549,
+    "revenue": 35535.92,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 13,
+    "starting_members": 1112,
+    "active_members": 661,
+    "retention_rate": 0.5944,
+    "revenue": 19830,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 14,
+    "starting_members": 1668,
+    "active_members": 1358,
+    "retention_rate": 0.8141,
+    "revenue": 33841.36,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 14,
+    "starting_members": 1112,
+    "active_members": 662,
+    "retention_rate": 0.5953,
+    "revenue": 19860,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 15,
+    "starting_members": 1668,
+    "active_members": 1389,
+    "retention_rate": 0.8327,
+    "revenue": 34613.88,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-09",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 15,
+    "starting_members": 1112,
+    "active_members": 630,
+    "retention_rate": 0.5665,
+    "revenue": 18900,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2024-10",
+    "months_since_acquisition": 0,
+    "starting_members": 1651,
+    "active_members": 1594,
+    "retention_rate": 0.9655,
+    "revenue": 39722.48,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2024-10",
+    "months_since_acquisition": 0,
+    "starting_members": 1100,
+    "active_members": 1075,
+    "retention_rate": 0.9773,
+    "revenue": 32250,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2024-11",
+    "months_since_acquisition": 1,
+    "starting_members": 1651,
+    "active_members": 1631,
+    "retention_rate": 0.9879,
+    "revenue": 40644.52,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2024-11",
+    "months_since_acquisition": 1,
+    "starting_members": 1100,
+    "active_members": 966,
+    "retention_rate": 0.8782,
+    "revenue": 28980,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2024-12",
+    "months_since_acquisition": 2,
+    "starting_members": 1651,
+    "active_members": 1585,
+    "retention_rate": 0.96,
+    "revenue": 39498.2,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2024-12",
+    "months_since_acquisition": 2,
+    "starting_members": 1100,
+    "active_members": 899,
+    "retention_rate": 0.8173,
+    "revenue": 26970,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2025-01",
+    "months_since_acquisition": 3,
+    "starting_members": 1651,
+    "active_members": 1485,
+    "retention_rate": 0.8995,
+    "revenue": 37006.2,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2025-01",
+    "months_since_acquisition": 3,
+    "starting_members": 1100,
+    "active_members": 830,
+    "retention_rate": 0.7545,
+    "revenue": 24900,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 4,
+    "starting_members": 1651,
+    "active_members": 1473,
+    "retention_rate": 0.8922,
+    "revenue": 36707.16,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 4,
+    "starting_members": 1100,
+    "active_members": 773,
+    "retention_rate": 0.7027,
+    "revenue": 23190,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 5,
+    "starting_members": 1651,
+    "active_members": 1470,
+    "retention_rate": 0.8904,
+    "revenue": 36632.4,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 5,
+    "starting_members": 1100,
+    "active_members": 781,
+    "retention_rate": 0.71,
+    "revenue": 23430,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 6,
+    "starting_members": 1651,
+    "active_members": 1457,
+    "retention_rate": 0.8825,
+    "revenue": 36308.44,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 6,
+    "starting_members": 1100,
+    "active_members": 713,
+    "retention_rate": 0.6482,
+    "revenue": 21390,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 7,
+    "starting_members": 1651,
+    "active_members": 1486,
+    "retention_rate": 0.9001,
+    "revenue": 37031.12,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 7,
+    "starting_members": 1100,
+    "active_members": 716,
+    "retention_rate": 0.6509,
+    "revenue": 21480,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 8,
+    "starting_members": 1651,
+    "active_members": 1380,
+    "retention_rate": 0.8359,
+    "revenue": 34389.6,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 8,
+    "starting_members": 1100,
+    "active_members": 690,
+    "retention_rate": 0.6273,
+    "revenue": 20700,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 9,
+    "starting_members": 1651,
+    "active_members": 1387,
+    "retention_rate": 0.8401,
+    "revenue": 34564.04,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 9,
+    "starting_members": 1100,
+    "active_members": 650,
+    "retention_rate": 0.5909,
+    "revenue": 19500,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 10,
+    "starting_members": 1651,
+    "active_members": 1389,
+    "retention_rate": 0.8413,
+    "revenue": 34613.88,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 10,
+    "starting_members": 1100,
+    "active_members": 662,
+    "retention_rate": 0.6018,
+    "revenue": 19860,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 11,
+    "starting_members": 1651,
+    "active_members": 1354,
+    "retention_rate": 0.8201,
+    "revenue": 33741.68,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 11,
+    "starting_members": 1100,
+    "active_members": 641,
+    "retention_rate": 0.5827,
+    "revenue": 19230,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 12,
+    "starting_members": 1651,
+    "active_members": 1395,
+    "retention_rate": 0.8449,
+    "revenue": 34763.4,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 12,
+    "starting_members": 1100,
+    "active_members": 626,
+    "retention_rate": 0.5691,
+    "revenue": 18780,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 13,
+    "starting_members": 1651,
+    "active_members": 1425,
+    "retention_rate": 0.8631,
+    "revenue": 35511.0,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 13,
+    "starting_members": 1100,
+    "active_members": 626,
+    "retention_rate": 0.5691,
+    "revenue": 18780,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 14,
+    "starting_members": 1651,
+    "active_members": 1382,
+    "retention_rate": 0.8371,
+    "revenue": 34439.44,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-10",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 14,
+    "starting_members": 1100,
+    "active_members": 646,
+    "retention_rate": 0.5873,
+    "revenue": 19380,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2024-11",
+    "months_since_acquisition": 0,
+    "starting_members": 1562,
+    "active_members": 1562,
+    "retention_rate": 1.0,
+    "revenue": 38925.04,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2024-11",
+    "months_since_acquisition": 0,
+    "starting_members": 1041,
+    "active_members": 1039,
+    "retention_rate": 0.9981,
+    "revenue": 31170,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2024-12",
+    "months_since_acquisition": 1,
+    "starting_members": 1562,
+    "active_members": 1495,
+    "retention_rate": 0.9571,
+    "revenue": 37255.4,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2024-12",
+    "months_since_acquisition": 1,
+    "starting_members": 1041,
+    "active_members": 909,
+    "retention_rate": 0.8732,
+    "revenue": 27270,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2025-01",
+    "months_since_acquisition": 2,
+    "starting_members": 1562,
+    "active_members": 1490,
+    "retention_rate": 0.9539,
+    "revenue": 37130.8,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2025-01",
+    "months_since_acquisition": 2,
+    "starting_members": 1041,
+    "active_members": 878,
+    "retention_rate": 0.8434,
+    "revenue": 26340,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 3,
+    "starting_members": 1562,
+    "active_members": 1420,
+    "retention_rate": 0.9091,
+    "revenue": 35386.4,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 3,
+    "starting_members": 1041,
+    "active_members": 770,
+    "retention_rate": 0.7397,
+    "revenue": 23100,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 4,
+    "starting_members": 1562,
+    "active_members": 1443,
+    "retention_rate": 0.9238,
+    "revenue": 35959.56,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 4,
+    "starting_members": 1041,
+    "active_members": 747,
+    "retention_rate": 0.7176,
+    "revenue": 22410,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 5,
+    "starting_members": 1562,
+    "active_members": 1421,
+    "retention_rate": 0.9097,
+    "revenue": 35411.32,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 5,
+    "starting_members": 1041,
+    "active_members": 731,
+    "retention_rate": 0.7022,
+    "revenue": 21930,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 6,
+    "starting_members": 1562,
+    "active_members": 1409,
+    "retention_rate": 0.902,
+    "revenue": 35112.28,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 6,
+    "starting_members": 1041,
+    "active_members": 705,
+    "retention_rate": 0.6772,
+    "revenue": 21150,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 7,
+    "starting_members": 1562,
+    "active_members": 1351,
+    "retention_rate": 0.8649,
+    "revenue": 33666.92,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 7,
+    "starting_members": 1041,
+    "active_members": 651,
+    "retention_rate": 0.6254,
+    "revenue": 19530,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 8,
+    "starting_members": 1562,
+    "active_members": 1356,
+    "retention_rate": 0.8681,
+    "revenue": 33791.52,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 8,
+    "starting_members": 1041,
+    "active_members": 666,
+    "retention_rate": 0.6398,
+    "revenue": 19980,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 9,
+    "starting_members": 1562,
+    "active_members": 1306,
+    "retention_rate": 0.8361,
+    "revenue": 32545.52,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 9,
+    "starting_members": 1041,
+    "active_members": 644,
+    "retention_rate": 0.6186,
+    "revenue": 19320,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 10,
+    "starting_members": 1562,
+    "active_members": 1317,
+    "retention_rate": 0.8431,
+    "revenue": 32819.64,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 10,
+    "starting_members": 1041,
+    "active_members": 630,
+    "retention_rate": 0.6052,
+    "revenue": 18900,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 11,
+    "starting_members": 1562,
+    "active_members": 1317,
+    "retention_rate": 0.8431,
+    "revenue": 32819.64,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 11,
+    "starting_members": 1041,
+    "active_members": 624,
+    "retention_rate": 0.5994,
+    "revenue": 18720,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 12,
+    "starting_members": 1562,
+    "active_members": 1265,
+    "retention_rate": 0.8099,
+    "revenue": 31523.8,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 12,
+    "starting_members": 1041,
+    "active_members": 622,
+    "retention_rate": 0.5975,
+    "revenue": 18660,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 13,
+    "starting_members": 1562,
+    "active_members": 1301,
+    "retention_rate": 0.8329,
+    "revenue": 32420.92,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-11",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 13,
+    "starting_members": 1041,
+    "active_members": 602,
+    "retention_rate": 0.5783,
+    "revenue": 18060,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-12",
+    "observation_month": "2024-12",
+    "months_since_acquisition": 0,
+    "starting_members": 1846,
+    "active_members": 1777,
+    "retention_rate": 0.9626,
+    "revenue": 44282.84,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-12",
+    "observation_month": "2024-12",
+    "months_since_acquisition": 0,
+    "starting_members": 1231,
+    "active_members": 1198,
+    "retention_rate": 0.9732,
+    "revenue": 35940,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-12",
+    "observation_month": "2025-01",
+    "months_since_acquisition": 1,
+    "starting_members": 1846,
+    "active_members": 1724,
+    "retention_rate": 0.9339,
+    "revenue": 42962.08,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-12",
+    "observation_month": "2025-01",
+    "months_since_acquisition": 1,
+    "starting_members": 1231,
+    "active_members": 1110,
+    "retention_rate": 0.9017,
+    "revenue": 33300,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-12",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 2,
+    "starting_members": 1846,
+    "active_members": 1746,
+    "retention_rate": 0.9458,
+    "revenue": 43510.32,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-12",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 2,
+    "starting_members": 1231,
+    "active_members": 1038,
+    "retention_rate": 0.8432,
+    "revenue": 31140,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-12",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 3,
+    "starting_members": 1846,
+    "active_members": 1713,
+    "retention_rate": 0.928,
+    "revenue": 42687.96,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-12",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 3,
+    "starting_members": 1231,
+    "active_members": 926,
+    "retention_rate": 0.7522,
+    "revenue": 27780,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-12",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 4,
+    "starting_members": 1846,
+    "active_members": 1701,
+    "retention_rate": 0.9215,
+    "revenue": 42388.92,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-12",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 4,
+    "starting_members": 1231,
+    "active_members": 874,
+    "retention_rate": 0.71,
+    "revenue": 26220,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-12",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 5,
+    "starting_members": 1846,
+    "active_members": 1636,
+    "retention_rate": 0.8862,
+    "revenue": 40769.12,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-12",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 5,
+    "starting_members": 1231,
+    "active_members": 874,
+    "retention_rate": 0.71,
+    "revenue": 26220,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-12",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 6,
+    "starting_members": 1846,
+    "active_members": 1676,
+    "retention_rate": 0.9079,
+    "revenue": 41765.92,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-12",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 6,
+    "starting_members": 1231,
+    "active_members": 810,
+    "retention_rate": 0.658,
+    "revenue": 24300,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-12",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 7,
+    "starting_members": 1846,
+    "active_members": 1573,
+    "retention_rate": 0.8521,
+    "revenue": 39199.16,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-12",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 7,
+    "starting_members": 1231,
+    "active_members": 788,
+    "retention_rate": 0.6401,
+    "revenue": 23640,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-12",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 8,
+    "starting_members": 1846,
+    "active_members": 1641,
+    "retention_rate": 0.8889,
+    "revenue": 40893.72,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-12",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 8,
+    "starting_members": 1231,
+    "active_members": 784,
+    "retention_rate": 0.6369,
+    "revenue": 23520,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-12",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 9,
+    "starting_members": 1846,
+    "active_members": 1623,
+    "retention_rate": 0.8792,
+    "revenue": 40445.16,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-12",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 9,
+    "starting_members": 1231,
+    "active_members": 741,
+    "retention_rate": 0.6019,
+    "revenue": 22230,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-12",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 10,
+    "starting_members": 1846,
+    "active_members": 1613,
+    "retention_rate": 0.8738,
+    "revenue": 40195.96,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-12",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 10,
+    "starting_members": 1231,
+    "active_members": 734,
+    "retention_rate": 0.5963,
+    "revenue": 22020,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-12",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 11,
+    "starting_members": 1846,
+    "active_members": 1542,
+    "retention_rate": 0.8353,
+    "revenue": 38426.64,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-12",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 11,
+    "starting_members": 1231,
+    "active_members": 744,
+    "retention_rate": 0.6044,
+    "revenue": 22320,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2024-12",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 12,
+    "starting_members": 1846,
+    "active_members": 1544,
+    "retention_rate": 0.8364,
+    "revenue": 38476.48,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2024-12",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 12,
+    "starting_members": 1231,
+    "active_members": 737,
+    "retention_rate": 0.5987,
+    "revenue": 22110,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-01",
+    "observation_month": "2025-01",
+    "months_since_acquisition": 0,
+    "starting_members": 2251,
+    "active_members": 2251,
+    "retention_rate": 1.0,
+    "revenue": 56094.92,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-01",
+    "observation_month": "2025-01",
+    "months_since_acquisition": 0,
+    "starting_members": 1500,
+    "active_members": 1448,
+    "retention_rate": 0.9653,
+    "revenue": 43440,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-01",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 1,
+    "starting_members": 2251,
+    "active_members": 2188,
+    "retention_rate": 0.972,
+    "revenue": 54524.96,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-01",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 1,
+    "starting_members": 1500,
+    "active_members": 1343,
+    "retention_rate": 0.8953,
+    "revenue": 40290,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-01",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 2,
+    "starting_members": 2251,
+    "active_members": 2134,
+    "retention_rate": 0.948,
+    "revenue": 53179.28,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-01",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 2,
+    "starting_members": 1500,
+    "active_members": 1208,
+    "retention_rate": 0.8053,
+    "revenue": 36240,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-01",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 3,
+    "starting_members": 2251,
+    "active_members": 2021,
+    "retention_rate": 0.8978,
+    "revenue": 50363.32,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-01",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 3,
+    "starting_members": 1500,
+    "active_members": 1162,
+    "retention_rate": 0.7747,
+    "revenue": 34860,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-01",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 4,
+    "starting_members": 2251,
+    "active_members": 2010,
+    "retention_rate": 0.8929,
+    "revenue": 50089.2,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-01",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 4,
+    "starting_members": 1500,
+    "active_members": 1097,
+    "retention_rate": 0.7313,
+    "revenue": 32910,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-01",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 5,
+    "starting_members": 2251,
+    "active_members": 2005,
+    "retention_rate": 0.8907,
+    "revenue": 49964.6,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-01",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 5,
+    "starting_members": 1500,
+    "active_members": 1058,
+    "retention_rate": 0.7053,
+    "revenue": 31740,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-01",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 6,
+    "starting_members": 2251,
+    "active_members": 1972,
+    "retention_rate": 0.8761,
+    "revenue": 49142.24,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-01",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 6,
+    "starting_members": 1500,
+    "active_members": 967,
+    "retention_rate": 0.6447,
+    "revenue": 29010,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-01",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 7,
+    "starting_members": 2251,
+    "active_members": 2022,
+    "retention_rate": 0.8983,
+    "revenue": 50388.24,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-01",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 7,
+    "starting_members": 1500,
+    "active_members": 960,
+    "retention_rate": 0.64,
+    "revenue": 28800,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-01",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 8,
+    "starting_members": 2251,
+    "active_members": 2016,
+    "retention_rate": 0.8956,
+    "revenue": 50238.72,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-01",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 8,
+    "starting_members": 1500,
+    "active_members": 925,
+    "retention_rate": 0.6167,
+    "revenue": 27750,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-01",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 9,
+    "starting_members": 2251,
+    "active_members": 1991,
+    "retention_rate": 0.8845,
+    "revenue": 49615.72,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-01",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 9,
+    "starting_members": 1500,
+    "active_members": 939,
+    "retention_rate": 0.626,
+    "revenue": 28170,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-01",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 10,
+    "starting_members": 2251,
+    "active_members": 1846,
+    "retention_rate": 0.8201,
+    "revenue": 46002.32,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-01",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 10,
+    "starting_members": 1500,
+    "active_members": 904,
+    "retention_rate": 0.6027,
+    "revenue": 27120,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-01",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 11,
+    "starting_members": 2251,
+    "active_members": 1863,
+    "retention_rate": 0.8276,
+    "revenue": 46425.96,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-01",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 11,
+    "starting_members": 1500,
+    "active_members": 899,
+    "retention_rate": 0.5993,
+    "revenue": 26970,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-02",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 0,
+    "starting_members": 1888,
+    "active_members": 1888,
+    "retention_rate": 1.0,
+    "revenue": 47048.96,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-02",
+    "observation_month": "2025-02",
+    "months_since_acquisition": 0,
+    "starting_members": 1259,
+    "active_members": 1259,
+    "retention_rate": 1.0,
+    "revenue": 37770,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-02",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 1,
+    "starting_members": 1888,
+    "active_members": 1776,
+    "retention_rate": 0.9407,
+    "revenue": 44257.92,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-02",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 1,
+    "starting_members": 1259,
+    "active_members": 1110,
+    "retention_rate": 0.8817,
+    "revenue": 33300,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-02",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 2,
+    "starting_members": 1888,
+    "active_members": 1819,
+    "retention_rate": 0.9635,
+    "revenue": 45329.48,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-02",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 2,
+    "starting_members": 1259,
+    "active_members": 993,
+    "retention_rate": 0.7887,
+    "revenue": 29790,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-02",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 3,
+    "starting_members": 1888,
+    "active_members": 1693,
+    "retention_rate": 0.8967,
+    "revenue": 42189.56,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-02",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 3,
+    "starting_members": 1259,
+    "active_members": 983,
+    "retention_rate": 0.7808,
+    "revenue": 29490,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-02",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 4,
+    "starting_members": 1888,
+    "active_members": 1693,
+    "retention_rate": 0.8967,
+    "revenue": 42189.56,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-02",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 4,
+    "starting_members": 1259,
+    "active_members": 906,
+    "retention_rate": 0.7196,
+    "revenue": 27180,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-02",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 5,
+    "starting_members": 1888,
+    "active_members": 1698,
+    "retention_rate": 0.8994,
+    "revenue": 42314.16,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-02",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 5,
+    "starting_members": 1259,
+    "active_members": 883,
+    "retention_rate": 0.7014,
+    "revenue": 26490,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-02",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 6,
+    "starting_members": 1888,
+    "active_members": 1692,
+    "retention_rate": 0.8962,
+    "revenue": 42164.64,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-02",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 6,
+    "starting_members": 1259,
+    "active_members": 865,
+    "retention_rate": 0.6871,
+    "revenue": 25950,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-02",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 7,
+    "starting_members": 1888,
+    "active_members": 1638,
+    "retention_rate": 0.8676,
+    "revenue": 40818.96,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-02",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 7,
+    "starting_members": 1259,
+    "active_members": 829,
+    "retention_rate": 0.6585,
+    "revenue": 24870,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-02",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 8,
+    "starting_members": 1888,
+    "active_members": 1642,
+    "retention_rate": 0.8697,
+    "revenue": 40918.64,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-02",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 8,
+    "starting_members": 1259,
+    "active_members": 790,
+    "retention_rate": 0.6275,
+    "revenue": 23700,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-02",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 9,
+    "starting_members": 1888,
+    "active_members": 1603,
+    "retention_rate": 0.849,
+    "revenue": 39946.76,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-02",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 9,
+    "starting_members": 1259,
+    "active_members": 772,
+    "retention_rate": 0.6132,
+    "revenue": 23160,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-02",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 10,
+    "starting_members": 1888,
+    "active_members": 1568,
+    "retention_rate": 0.8305,
+    "revenue": 39074.56,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-02",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 10,
+    "starting_members": 1259,
+    "active_members": 731,
+    "retention_rate": 0.5806,
+    "revenue": 21930,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-03",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 0,
+    "starting_members": 1812,
+    "active_members": 1812,
+    "retention_rate": 1.0,
+    "revenue": 45155.04,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-03",
+    "observation_month": "2025-03",
+    "months_since_acquisition": 0,
+    "starting_members": 1208,
+    "active_members": 1201,
+    "retention_rate": 0.9942,
+    "revenue": 36030,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-03",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 1,
+    "starting_members": 1812,
+    "active_members": 1734,
+    "retention_rate": 0.957,
+    "revenue": 43211.28,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-03",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 1,
+    "starting_members": 1208,
+    "active_members": 1062,
+    "retention_rate": 0.8791,
+    "revenue": 31860,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-03",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 2,
+    "starting_members": 1812,
+    "active_members": 1684,
+    "retention_rate": 0.9294,
+    "revenue": 41965.28,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-03",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 2,
+    "starting_members": 1208,
+    "active_members": 968,
+    "retention_rate": 0.8013,
+    "revenue": 29040,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-03",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 3,
+    "starting_members": 1812,
+    "active_members": 1670,
+    "retention_rate": 0.9216,
+    "revenue": 41616.4,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-03",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 3,
+    "starting_members": 1208,
+    "active_members": 957,
+    "retention_rate": 0.7922,
+    "revenue": 28710,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-03",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 4,
+    "starting_members": 1812,
+    "active_members": 1615,
+    "retention_rate": 0.8913,
+    "revenue": 40245.8,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-03",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 4,
+    "starting_members": 1208,
+    "active_members": 903,
+    "retention_rate": 0.7475,
+    "revenue": 27090,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-03",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 5,
+    "starting_members": 1812,
+    "active_members": 1621,
+    "retention_rate": 0.8946,
+    "revenue": 40395.32,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-03",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 5,
+    "starting_members": 1208,
+    "active_members": 819,
+    "retention_rate": 0.678,
+    "revenue": 24570,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-03",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 6,
+    "starting_members": 1812,
+    "active_members": 1644,
+    "retention_rate": 0.9073,
+    "revenue": 40968.48,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-03",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 6,
+    "starting_members": 1208,
+    "active_members": 802,
+    "retention_rate": 0.6639,
+    "revenue": 24060,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-03",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 7,
+    "starting_members": 1812,
+    "active_members": 1631,
+    "retention_rate": 0.9001,
+    "revenue": 40644.52,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-03",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 7,
+    "starting_members": 1208,
+    "active_members": 778,
+    "retention_rate": 0.644,
+    "revenue": 23340,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-03",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 8,
+    "starting_members": 1812,
+    "active_members": 1523,
+    "retention_rate": 0.8405,
+    "revenue": 37953.16,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-03",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 8,
+    "starting_members": 1208,
+    "active_members": 766,
+    "retention_rate": 0.6341,
+    "revenue": 22980,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-03",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 9,
+    "starting_members": 1812,
+    "active_members": 1588,
+    "retention_rate": 0.8764,
+    "revenue": 39572.96,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-03",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 9,
+    "starting_members": 1208,
+    "active_members": 723,
+    "retention_rate": 0.5985,
+    "revenue": 21690,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-04",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 0,
+    "starting_members": 1659,
+    "active_members": 1632,
+    "retention_rate": 0.9837,
+    "revenue": 40669.44,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-04",
+    "observation_month": "2025-04",
+    "months_since_acquisition": 0,
+    "starting_members": 1106,
+    "active_members": 1066,
+    "retention_rate": 0.9638,
+    "revenue": 31980,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-04",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 1,
+    "starting_members": 1659,
+    "active_members": 1605,
+    "retention_rate": 0.9675,
+    "revenue": 39996.6,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-04",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 1,
+    "starting_members": 1106,
+    "active_members": 995,
+    "retention_rate": 0.8996,
+    "revenue": 29850,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-04",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 2,
+    "starting_members": 1659,
+    "active_members": 1606,
+    "retention_rate": 0.9681,
+    "revenue": 40021.52,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-04",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 2,
+    "starting_members": 1106,
+    "active_members": 915,
+    "retention_rate": 0.8273,
+    "revenue": 27450,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-04",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 3,
+    "starting_members": 1659,
+    "active_members": 1581,
+    "retention_rate": 0.953,
+    "revenue": 39398.52,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-04",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 3,
+    "starting_members": 1106,
+    "active_members": 855,
+    "retention_rate": 0.7731,
+    "revenue": 25650,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-04",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 4,
+    "starting_members": 1659,
+    "active_members": 1533,
+    "retention_rate": 0.9241,
+    "revenue": 38202.36,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-04",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 4,
+    "starting_members": 1106,
+    "active_members": 803,
+    "retention_rate": 0.726,
+    "revenue": 24090,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-04",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 5,
+    "starting_members": 1659,
+    "active_members": 1446,
+    "retention_rate": 0.8716,
+    "revenue": 36034.32,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-04",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 5,
+    "starting_members": 1106,
+    "active_members": 754,
+    "retention_rate": 0.6817,
+    "revenue": 22620,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-04",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 6,
+    "starting_members": 1659,
+    "active_members": 1431,
+    "retention_rate": 0.8626,
+    "revenue": 35660.52,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-04",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 6,
+    "starting_members": 1106,
+    "active_members": 752,
+    "retention_rate": 0.6799,
+    "revenue": 22560,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-04",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 7,
+    "starting_members": 1659,
+    "active_members": 1404,
+    "retention_rate": 0.8463,
+    "revenue": 34987.68,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-04",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 7,
+    "starting_members": 1106,
+    "active_members": 718,
+    "retention_rate": 0.6492,
+    "revenue": 21540,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-04",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 8,
+    "starting_members": 1659,
+    "active_members": 1422,
+    "retention_rate": 0.8571,
+    "revenue": 35436.24,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-04",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 8,
+    "starting_members": 1106,
+    "active_members": 708,
+    "retention_rate": 0.6401,
+    "revenue": 21240,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-05",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 0,
+    "starting_members": 1492,
+    "active_members": 1489,
+    "retention_rate": 0.998,
+    "revenue": 37105.88,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-05",
+    "observation_month": "2025-05",
+    "months_since_acquisition": 0,
+    "starting_members": 995,
+    "active_members": 995,
+    "retention_rate": 1.0,
+    "revenue": 29850,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-05",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 1,
+    "starting_members": 1492,
+    "active_members": 1398,
+    "retention_rate": 0.937,
+    "revenue": 34838.16,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-05",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 1,
+    "starting_members": 995,
+    "active_members": 859,
+    "retention_rate": 0.8633,
+    "revenue": 25770,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-05",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 2,
+    "starting_members": 1492,
+    "active_members": 1459,
+    "retention_rate": 0.9779,
+    "revenue": 36358.28,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-05",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 2,
+    "starting_members": 995,
+    "active_members": 824,
+    "retention_rate": 0.8281,
+    "revenue": 24720,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-05",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 3,
+    "starting_members": 1492,
+    "active_members": 1383,
+    "retention_rate": 0.9269,
+    "revenue": 34464.36,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-05",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 3,
+    "starting_members": 995,
+    "active_members": 776,
+    "retention_rate": 0.7799,
+    "revenue": 23280,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-05",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 4,
+    "starting_members": 1492,
+    "active_members": 1381,
+    "retention_rate": 0.9256,
+    "revenue": 34414.52,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-05",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 4,
+    "starting_members": 995,
+    "active_members": 701,
+    "retention_rate": 0.7045,
+    "revenue": 21030,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-05",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 5,
+    "starting_members": 1492,
+    "active_members": 1380,
+    "retention_rate": 0.9249,
+    "revenue": 34389.6,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-05",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 5,
+    "starting_members": 995,
+    "active_members": 699,
+    "retention_rate": 0.7025,
+    "revenue": 20970,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-05",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 6,
+    "starting_members": 1492,
+    "active_members": 1316,
+    "retention_rate": 0.882,
+    "revenue": 32794.72,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-05",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 6,
+    "starting_members": 995,
+    "active_members": 671,
+    "retention_rate": 0.6744,
+    "revenue": 20130,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-05",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 7,
+    "starting_members": 1492,
+    "active_members": 1292,
+    "retention_rate": 0.866,
+    "revenue": 32196.64,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-05",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 7,
+    "starting_members": 995,
+    "active_members": 660,
+    "retention_rate": 0.6633,
+    "revenue": 19800,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-06",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 0,
+    "starting_members": 1443,
+    "active_members": 1443,
+    "retention_rate": 1.0,
+    "revenue": 35959.56,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-06",
+    "observation_month": "2025-06",
+    "months_since_acquisition": 0,
+    "starting_members": 962,
+    "active_members": 962,
+    "retention_rate": 1.0,
+    "revenue": 28860,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-06",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 1,
+    "starting_members": 1443,
+    "active_members": 1361,
+    "retention_rate": 0.9432,
+    "revenue": 33916.12,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-06",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 1,
+    "starting_members": 962,
+    "active_members": 869,
+    "retention_rate": 0.9033,
+    "revenue": 26070,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-06",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 2,
+    "starting_members": 1443,
+    "active_members": 1357,
+    "retention_rate": 0.9404,
+    "revenue": 33816.44,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-06",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 2,
+    "starting_members": 962,
+    "active_members": 807,
+    "retention_rate": 0.8389,
+    "revenue": 24210,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-06",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 3,
+    "starting_members": 1443,
+    "active_members": 1293,
+    "retention_rate": 0.896,
+    "revenue": 32221.56,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-06",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 3,
+    "starting_members": 962,
+    "active_members": 717,
+    "retention_rate": 0.7453,
+    "revenue": 21510,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-06",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 4,
+    "starting_members": 1443,
+    "active_members": 1274,
+    "retention_rate": 0.8829,
+    "revenue": 31748.08,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-06",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 4,
+    "starting_members": 962,
+    "active_members": 682,
+    "retention_rate": 0.7089,
+    "revenue": 20460,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-06",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 5,
+    "starting_members": 1443,
+    "active_members": 1276,
+    "retention_rate": 0.8843,
+    "revenue": 31797.92,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-06",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 5,
+    "starting_members": 962,
+    "active_members": 679,
+    "retention_rate": 0.7058,
+    "revenue": 20370,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-06",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 6,
+    "starting_members": 1443,
+    "active_members": 1264,
+    "retention_rate": 0.876,
+    "revenue": 31498.88,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-06",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 6,
+    "starting_members": 962,
+    "active_members": 661,
+    "retention_rate": 0.6871,
+    "revenue": 19830,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-07",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 0,
+    "starting_members": 1374,
+    "active_members": 1374,
+    "retention_rate": 1.0,
+    "revenue": 34240.08,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-07",
+    "observation_month": "2025-07",
+    "months_since_acquisition": 0,
+    "starting_members": 916,
+    "active_members": 916,
+    "retention_rate": 1.0,
+    "revenue": 27480,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-07",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 1,
+    "starting_members": 1374,
+    "active_members": 1302,
+    "retention_rate": 0.9476,
+    "revenue": 32445.84,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-07",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 1,
+    "starting_members": 916,
+    "active_members": 809,
+    "retention_rate": 0.8832,
+    "revenue": 24270,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-07",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 2,
+    "starting_members": 1374,
+    "active_members": 1303,
+    "retention_rate": 0.9483,
+    "revenue": 32470.76,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-07",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 2,
+    "starting_members": 916,
+    "active_members": 727,
+    "retention_rate": 0.7937,
+    "revenue": 21810,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-07",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 3,
+    "starting_members": 1374,
+    "active_members": 1253,
+    "retention_rate": 0.9119,
+    "revenue": 31224.76,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-07",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 3,
+    "starting_members": 916,
+    "active_members": 703,
+    "retention_rate": 0.7675,
+    "revenue": 21090,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-07",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 4,
+    "starting_members": 1374,
+    "active_members": 1244,
+    "retention_rate": 0.9054,
+    "revenue": 31000.48,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-07",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 4,
+    "starting_members": 916,
+    "active_members": 649,
+    "retention_rate": 0.7085,
+    "revenue": 19470,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-07",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 5,
+    "starting_members": 1374,
+    "active_members": 1268,
+    "retention_rate": 0.9229,
+    "revenue": 31598.56,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-07",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 5,
+    "starting_members": 916,
+    "active_members": 622,
+    "retention_rate": 0.679,
+    "revenue": 18660,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-08",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 0,
+    "starting_members": 1494,
+    "active_members": 1494,
+    "retention_rate": 1.0,
+    "revenue": 37230.48,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-08",
+    "observation_month": "2025-08",
+    "months_since_acquisition": 0,
+    "starting_members": 996,
+    "active_members": 996,
+    "retention_rate": 1.0,
+    "revenue": 29880,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-08",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 1,
+    "starting_members": 1494,
+    "active_members": 1452,
+    "retention_rate": 0.9719,
+    "revenue": 36183.84,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-08",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 1,
+    "starting_members": 996,
+    "active_members": 893,
+    "retention_rate": 0.8966,
+    "revenue": 26790,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-08",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 2,
+    "starting_members": 1494,
+    "active_members": 1418,
+    "retention_rate": 0.9491,
+    "revenue": 35336.56,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-08",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 2,
+    "starting_members": 996,
+    "active_members": 831,
+    "retention_rate": 0.8343,
+    "revenue": 24930,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-08",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 3,
+    "starting_members": 1494,
+    "active_members": 1336,
+    "retention_rate": 0.8942,
+    "revenue": 33293.12,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-08",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 3,
+    "starting_members": 996,
+    "active_members": 738,
+    "retention_rate": 0.741,
+    "revenue": 22140,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-08",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 4,
+    "starting_members": 1494,
+    "active_members": 1366,
+    "retention_rate": 0.9143,
+    "revenue": 34040.72,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-08",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 4,
+    "starting_members": 996,
+    "active_members": 727,
+    "retention_rate": 0.7299,
+    "revenue": 21810,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-09",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 0,
+    "starting_members": 1795,
+    "active_members": 1795,
+    "retention_rate": 1.0,
+    "revenue": 44731.4,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-09",
+    "observation_month": "2025-09",
+    "months_since_acquisition": 0,
+    "starting_members": 1196,
+    "active_members": 1196,
+    "retention_rate": 1.0,
+    "revenue": 35880,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-09",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 1,
+    "starting_members": 1795,
+    "active_members": 1722,
+    "retention_rate": 0.9593,
+    "revenue": 42912.24,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-09",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 1,
+    "starting_members": 1196,
+    "active_members": 1057,
+    "retention_rate": 0.8838,
+    "revenue": 31710,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-09",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 2,
+    "starting_members": 1795,
+    "active_members": 1696,
+    "retention_rate": 0.9448,
+    "revenue": 42264.32,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-09",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 2,
+    "starting_members": 1196,
+    "active_members": 984,
+    "retention_rate": 0.8227,
+    "revenue": 29520,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-09",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 3,
+    "starting_members": 1795,
+    "active_members": 1636,
+    "retention_rate": 0.9114,
+    "revenue": 40769.12,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-09",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 3,
+    "starting_members": 1196,
+    "active_members": 945,
+    "retention_rate": 0.7901,
+    "revenue": 28350,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-10",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 0,
+    "starting_members": 1706,
+    "active_members": 1695,
+    "retention_rate": 0.9936,
+    "revenue": 42239.4,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-10",
+    "observation_month": "2025-10",
+    "months_since_acquisition": 0,
+    "starting_members": 1137,
+    "active_members": 1137,
+    "retention_rate": 1.0,
+    "revenue": 34110,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-10",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 1,
+    "starting_members": 1706,
+    "active_members": 1667,
+    "retention_rate": 0.9771,
+    "revenue": 41541.64,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-10",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 1,
+    "starting_members": 1137,
+    "active_members": 981,
+    "retention_rate": 0.8628,
+    "revenue": 29430,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-10",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 2,
+    "starting_members": 1706,
+    "active_members": 1564,
+    "retention_rate": 0.9168,
+    "revenue": 38974.88,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-10",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 2,
+    "starting_members": 1137,
+    "active_members": 898,
+    "retention_rate": 0.7898,
+    "revenue": 26940,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-11",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 0,
+    "starting_members": 1621,
+    "active_members": 1606,
+    "retention_rate": 0.9907,
+    "revenue": 40021.52,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-11",
+    "observation_month": "2025-11",
+    "months_since_acquisition": 0,
+    "starting_members": 1081,
+    "active_members": 1074,
+    "retention_rate": 0.9935,
+    "revenue": 32220,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-11",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 1,
+    "starting_members": 1621,
+    "active_members": 1531,
+    "retention_rate": 0.9445,
+    "revenue": 38152.52,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-11",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 1,
+    "starting_members": 1081,
+    "active_members": 953,
+    "retention_rate": 0.8816,
+    "revenue": 28590,
+    "plan_type": "monthly"
+  },
+  {
+    "cohort_month": "2025-12",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 0,
+    "starting_members": 2009,
+    "active_members": 1972,
+    "retention_rate": 0.9816,
+    "revenue": 49142.24,
+    "plan_type": "annual"
+  },
+  {
+    "cohort_month": "2025-12",
+    "observation_month": "2025-12",
+    "months_since_acquisition": 0,
+    "starting_members": 1339,
+    "active_members": 1339,
+    "retention_rate": 1.0,
+    "revenue": 40170,
+    "plan_type": "monthly"
+  }
+]

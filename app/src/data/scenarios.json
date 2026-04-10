@@ -1,0 +1,49 @@
+{
+  "paid_social_scenario": {
+    "base_monthly_spend": 420000,
+    "new_monthly_spend": 483000.0,
+    "incremental_monthly_spend": 63000.0,
+    "incremental_monthly_traffic": 29999,
+    "incremental_monthly_conversions": 517,
+    "base_cac": 85,
+    "projected_cac": 78.95,
+    "blended_arpu": 26.95,
+    "monthly_contribution": 9057.22,
+    "payback_months": 7.0,
+    "quarterly_incremental_revenue": 41802.55,
+    "sensitivity": [
+      {
+        "retention_adjustment": -0.01,
+        "adjusted_monthly_churn": 0.025,
+        "avg_lifetime_months": 40.0,
+        "estimated_ltv": 700.75,
+        "ltv_to_cac": 8.88
+      },
+      {
+        "retention_adjustment": 0.0,
+        "adjusted_monthly_churn": 0.035,
+        "avg_lifetime_months": 28.6,
+        "estimated_ltv": 501.04,
+        "ltv_to_cac": 6.35
+      },
+      {
+        "retention_adjustment": 0.005,
+        "adjusted_monthly_churn": 0.04,
+        "avg_lifetime_months": 25.0,
+        "estimated_ltv": 437.97,
+        "ltv_to_cac": 5.55
+      }
+    ]
+  },
+  "retention_scenario": {
+    "current_monthly_churn": 0.035,
+    "target_monthly_churn": 0.03,
+    "implementation_cost_monthly": 45000,
+    "ramp_months": 2,
+    "base_avg_lifetime_months": 28.6,
+    "improved_avg_lifetime_months": 33.3,
+    "ltv_gain_per_member": 82.34,
+    "current_active_base_estimate": 42000,
+    "annual_value_at_scale": 103852.25
+  }
+}
